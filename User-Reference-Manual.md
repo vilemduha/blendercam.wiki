@@ -1,7 +1,7 @@
 #Panel Descriptions#
 ___
 ##CAM operations panel##
-
+![CAM operations](https://cloud.githubusercontent.com/assets/648108/11920578/16eeb8fa-a74a-11e5-97ea-7ae41191bd1b.png)
 * **Calculate path**
 This calculates the operation which is currently selected in the cam operations list.
 
