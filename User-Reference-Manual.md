@@ -1,44 +1,38 @@
 #Panel Descriptions#
 ___
 ##CAM operations panel##
-![CAM operations](https://cloud.githubusercontent.com/assets/648108/11920578/16eeb8fa-a74a-11e5-97ea-7ae41191bd1b.png)
-* **Calculate path**
-This calculates the operation which is currently selected in the cam operations list.
+![CAM operations](https://cloud.githubusercontent.com/assets/648108/11920726/02b9abf8-a74d-11e5-8b2b-afbcf112387c.png)
+* **Calculate path** - This calculates the operation which is currently selected in the cam operations list. The Button will stay selected until the calculation is completed.
 
-* **Calculate path in background**
-It is important to save your file before using this function. It calculates the path, while you can continue working on setting up other operations.
+* **Calculate path in background** - It is important to save your file before using this function. It calculates the path, while you can continue working on setting up other operations.
 
-* **Simulate operation**
-Works for 3 axis operations, but not for all. It creates a new object which shows the simulation - the subdivision of the object can be increased, and the resolution of the simulation also depends on simulation sampling raster detail, which is in the optimization panel
+* **Simulate operation** - Works for 3 axis operations, but not for all. It creates a new object which shows the simulation - the subdivision of the object can be increased, and the resolution of the simulation also depends on simulation sampling raster detail, which is in the optimization panel
 
-* **Operation name**
-Select this field to change the name of the currently selected operation.
+* **Operation name** - Select this field to change the name of the currently selected operation.
 
-* **File name**
-Name of the gcode file. The file extension used will be determined by the g-code post processor selected.  If enabled, the file will be automatically saved after the computation of the operation, in the same folder where you save the project.
+* **File name** - Name of the gcode file. The file extension used will be determined by the g-code post processor selected.  If enabled, the file will be automatically saved after the computation of the operation, in the same folder where you save the project.
 
-* **Source of data**
-This can be either 1 object, a group of objects, or an image.
+* **Source of data** - This can be either 1 object, a group of objects, or an image.
 
-  * **Object**
-Select the object. write it's name in the field, it should auto-complete and give a list of objects to select from.
+  * **Object** - Select the object. write it's name in the field, it should auto-complete and give a list of objects to select from.
 
-  * **Group**
-Select all objects you want to use, and hit Ctrl+G to create a new group. Then type name of the group in the field(Group will be the name of the first group you create).
+  * **Group** - Select all objects you want to use, and hit Ctrl+G to create a new group. Then type name of the group in the field(Group will be the name of the first group you create).
 
-  * **Image**
-Open an image, put the name here.
+  * **Image** - Open an image, put the name here.
 
 
-###CAM info and warnings###
-this panel will show any trouble found during the computation, estimated operation time, and chipload data
+##CAM info and Warnings Panel##
+![Cam Info & warnings](https://cloud.githubusercontent.com/assets/648108/11920728/0c714c8c-a74d-11e5-9e35-8bbf67ccbc1a.png)
+
+This panel will show any trouble found during the computation, estimated operation time, and chipload data
 
 
-###CAM operation setup###
-Strategy - sets one of the strategies.
+##CAM operation setup Panel##
+* **Strategy**
+sets one of the strategies.
 
 various strategies will combine these parameters:
-distance between toolpaths - also called stepover in other applications
+* **distance between toolpaths** - also called stepover in other applications
 distance along toolpaths - how dense will be the operation path. This can influence accuracy of the machining.
 angle of paths - this rotates the parallel and cross strategies by the specified amount. Note that e.g. rotating by 90 changes the basic axis from X to Y
 parallel step back - this function is only for finishing pass, where you still have to cut some substantial amount of material, and want also to save the cutter. If you set up to climb movement, it goes with climb into material, then goes in the other direction one step back - this uses the back movement of the machine for finishing the surface. Note that this also means the cutting into material will happen with a rate which is 2x of distance between toolpaths If you don't know what this all means, don't use this function.
