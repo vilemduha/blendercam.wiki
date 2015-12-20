@@ -1,22 +1,33 @@
-#Panel Descriptions:#
+#Panel Descriptions#
 
-##CAM operations panel:##
+##CAM operations panel##
 
-###Calculate path### - this calculates the operation which is currently selected
+###Calculate path###
+this calculates the operation which is currently selected
 
-###Calculate path in background### - it is important to save your file before using this function. It calculates the path, while you can continue working on setting up other operations.
+###Calculate path in background###
+It is important to save your file before using this function. It calculates the path, while you can continue working on setting up other operations.
 
-###Simulate operation### - works for 3 axis operations, but not for all. It creates a new object which shows the simulation - the subdivision of the object can be increased, and the resolution of the simulation also depends on simulation sampling raster detail, which is in the optimization panel
+###Simulate operation###
+Works for 3 axis operations, but not for all. It creates a new object which shows the simulation - the subdivision of the object can be increased, and the resolution of the simulation also depends on simulation sampling raster detail, which is in the optimization panel
 
 ###Operation name###
+Select this field to change the name of the operation.
 
-###File name### - name of the gcode file. The file is automatically saved after the computation of the operation, in the same folder where you save the project.
+###File name###
+Name of the gcode file. The file extension used will be determined by the g-code post processor selected.  If enabled, the file will be automatically saved after the computation of the operation, in the same folder where you save the project.
 
-###Source of data### - this can be either 1 object, a group of objects, or an image.
+###Source of data###
+This can be either 1 object, a group of objects, or an image.
 
-####Object#### - select the object. write it's name in the field, it should auto-complete
-####Group#### - select all objects you want to use, and hit Ctrl+G to create a new group. Then type name of the group in the field(Group will be the name of the first group you create)
-Image - open an image, put the name here
+####Object####
+Select the object. write it's name in the field, it should auto-complete and give a list of objects to select from.
+
+####Group####
+Select all objects you want to use, and hit Ctrl+G to create a new group. Then type name of the group in the field(Group will be the name of the first group you create).
+
+####Image####
+Open an image, put the name here.
 
 
 ###CAM info and warnings###
