@@ -1,23 +1,23 @@
 #Panel Descriptions#
-
+___
 ##CAM operations panel##
 
-###Calculate path###
-this calculates the operation which is currently selected
+* **Calculate path**
+This calculates the operation which is currently selected in the cam operations list.
 
-###Calculate path in background###
+* **Calculate path in background**
 It is important to save your file before using this function. It calculates the path, while you can continue working on setting up other operations.
 
-###Simulate operation###
+* **Simulate operation**
 Works for 3 axis operations, but not for all. It creates a new object which shows the simulation - the subdivision of the object can be increased, and the resolution of the simulation also depends on simulation sampling raster detail, which is in the optimization panel
 
-###Operation name###
-Select this field to change the name of the operation.
+* **Operation name**
+Select this field to change the name of the currently selected operation.
 
-###File name###
+* **File name**
 Name of the gcode file. The file extension used will be determined by the g-code post processor selected.  If enabled, the file will be automatically saved after the computation of the operation, in the same folder where you save the project.
 
-###Source of data###
+* **Source of data**
 This can be either 1 object, a group of objects, or an image.
 
 ####Object####
