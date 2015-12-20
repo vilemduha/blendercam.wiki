@@ -20,13 +20,13 @@ Name of the gcode file. The file extension used will be determined by the g-code
 * **Source of data**
 This can be either 1 object, a group of objects, or an image.
 
-####Object####
+  * **Object**
 Select the object. write it's name in the field, it should auto-complete and give a list of objects to select from.
 
-####Group####
+  * **Group**
 Select all objects you want to use, and hit Ctrl+G to create a new group. Then type name of the group in the field(Group will be the name of the first group you create).
 
-####Image####
+  * **Image**
 Open an image, put the name here.
 
 
