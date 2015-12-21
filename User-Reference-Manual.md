@@ -80,17 +80,18 @@ Material origin and Material size are used in case when the material is not the 
 
 ##CAM movement panel##
 ![CAM Movement](https://cloud.githubusercontent.com/assets/648108/11921571/e58cfbba-a761-11e5-8a9b-b316f48cd678.png)
-Movement type - is supported only for some of the strategies, sets up how the cutter moves into the material
- Meander - sometimes also called ZigZag , this means you don't care which direction the cutter goes into the material. 
-Climb - the default movement, and mostly used when doing CNC machining. 
-Conventional - 
-Spindle rotation - this parameter is not exported, but it is used when setting up the movement type, because with the spindle rotating CCW, all operations go in opposite direction.
-Free movement height - how high will the cutter travel when moving between toolpaths
-First down - for cutout strategy. If on, the paths are cut one by one to the full depth(all layers), otherwise first all the silhouettes are cut on layer 1, then 2....
-Ramp contour - for cutout strategy, instead of going layer by layer, it goes down all the way on a ramp.
-Ramp out - also going out is performed on a ramp, to prevent burning of the finished piece by staying on one place in XY axes.
-Stay low if possible - tries to not lift the cutter when going from 1 path to other, when the paths are closer to each other than the cutter radius, which means no extra material will be cut during this travel move.
-Protect vertical - when the angle of the path is above verticality limit, the move will be made vertical. this way vertical surfaces won't get a slope because of the distance between the path points.
+
+* **Movement type** - is supported only for some of the strategies, sets up how the cutter moves into the material
+  * **Meander/ZigZag** - sometimes also called ZigZag , this means you don't care which direction the cutter goes into the material. 
+  * **Climb/Down Milling** - the default movement, and mostly used when doing CNC machining if the machine has no or very little backlash. The cutter rotates with the direction of the feed. It can produce a better finish, less stress on the bit, and less power required. If the machine has backlash then Conventional milling is a better choice.
+  * **Conventional/Up milling** - The cutter rotates against the direction of the feed.  If the machine has backlash that can not be compensated for then this is the better choice.  Some woods cut better with this method but grain direction also has to be considered.
+* **Spindle rotation** - this parameter is not exported, but it is used when setting up the movement type, because with the spindle rotating CCW, all operations go in opposite direction.
+* **Free movement height** - how high will the cutter travel when moving between toolpaths.  Keep it as low as possible to reduce total cutting time.  The Z axis usually has the slowest rapid rates compared to the other two axis X and Y.
+* **First down** - for cutout strategy. If on, the paths are cut one by one to the full depth(all layers), otherwise first all the silhouettes are cut on layer 1, then 2....
+* **Ramp contour** - for cutout strategy, instead of going layer by layer, it goes down all the way on a ramp.
+* **Ramp out** - also going out is performed on a ramp, to prevent burning of the finished piece by staying on one place in XY axes.
+* **Stay low if possible** - tries to not lift the cutter when going from 1 path to other, when the paths are closer to each other than the cutter radius, which means no extra material will be cut during this travel move.
+* **Protect vertical** - when the angle of the path is above verticality limit, the move will be made vertical. this way vertical surfaces won't get a slope because of the distance between the path points.
 
 
 ##CAM feedrate panel##
