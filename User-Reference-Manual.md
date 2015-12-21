@@ -1,4 +1,4 @@
-#Blendercam Panel Descriptions
+# Blendercam Panel Descriptions
 ___
 * [CAM operations](#cam-operations-panel)
 * [CAM info and Warnings](#cam-info-and-warnings-panel)
@@ -36,11 +36,15 @@ ___
 
   * **Image** - Open an image, put the name here.
 
+___
+
 
 ## CAM info and Warnings Panel
 ![Cam Info & warnings](https://cloud.githubusercontent.com/assets/648108/11920728/0c714c8c-a74d-11e5-9e35-8bbf67ccbc1a.png)
 
 This panel will show any trouble found during the computation, estimated operation time, and chipload data
+
+___
 
 
 ## CAM operation setup Panel
@@ -57,6 +61,9 @@ various strategies will combine these parameters:
   * **Carve depth** - decides how deep below the surface will go the carve operation
 Dont merge outlines when cutting - for cutout strategy. Does never merge outlines - this results into cutting in the object area! It is usefull when milling PCBs, where you don't need exact shape but need to separate areas with engraving.
   * **Use bridges** - for cutout operation, places automatically bridges by the rules set by options that will appear after this is enabled: width, height, minimum per curve, distance.
+
+___
+
 
 ## CAM optimisation Panel
 ![Cam Optimization](https://cloud.githubusercontent.com/assets/648108/11921370/2e80619e-a75e-11e5-9469-4ba8de9ef775.png)
@@ -75,6 +82,8 @@ This panel is crucial for performance of blenderCAM.
 Simulation sampling raster detail - same as sampling raster detail, but only for simulation
 Detail of circles used for curve offsets - exactly what it says
 
+___
+
 
 ## CAM operation area panel
 ![CAM Operation Area](https://cloud.githubusercontent.com/assets/648108/11921390/a79d882c-a75e-11e5-8af2-4c122b82cfcc.png)
@@ -85,6 +94,8 @@ Detail of circles used for curve offsets - exactly what it says
   * **around** - object silhouette will be used, with a radius specified by Ambient radius
 * **Depth from object** - takes object depth and sets up the total depth of the operation from it. Otherwise, you can use Operation depth to do the same manually.
 
+___
+
 
 ## CAM material size and position panel
 ![CAM material size and position](https://cloud.githubusercontent.com/assets/648108/11922410/063c73ee-a76d-11e5-8869-10e85288cfb5.png)
@@ -92,6 +103,8 @@ Detail of circles used for curve offsets - exactly what it says
 * **Estimate from model** - will assume the workpiece/material has the same size as the model, with radius around the model.
 If not enabled then the Material origin and Material size are used in case when the material/workpiece is not the same as the model.  The 3D view will show the machine work area with a hashed outline and the material size and position will be a lighter grey.  The material object is not selectable in the 3D view but can be selected in the Outliner and has the name CAM_material.
 * **Position object** - this will move the object to positive X and Y and negative Z so that it is fully in the work area and closest to the origin.
+
+___
 
 
 ## CAM movement panel
@@ -109,6 +122,8 @@ If not enabled then the Material origin and Material size are used in case when 
 * **Stay low if possible** - tries to not lift the cutter when going from 1 path to other, when the paths are closer to each other than the cutter radius, which means no extra material will be cut during this travel move.
 * **Protect vertical** - when the angle of the path is above verticality limit, the move will be made vertical. this way vertical surfaces won't get a slope because of the distance between the path points.
 
+___
+
 
 ## CAM feedrate panel
 ![CAM feedrate](https://cloud.githubusercontent.com/assets/648108/11921794/1fc1b318-a765-11e5-873b-8ded908201dc.png)
@@ -117,6 +132,8 @@ If not enabled then the Material origin and Material size are used in case when 
 * **Plunge speed** - the feed speed gets reduced when the slope of the path is above the Plunge angle
 * **Spindle rpm** - spindle revolutions per minute
 
+
+___
 
 
 ## CAM cutter panel
@@ -137,6 +154,8 @@ If not enabled then the Material origin and Material size are used in case when 
 * **Tool description** - A description of the tool.  Currently this is not used for anything.  
 
 
+___
+
 
 ## CAM machine panel
 ![Cam machine](https://cloud.githubusercontent.com/assets/648108/11923628/b834aee0-a77c-11e5-9796-db13660286d5.png)
@@ -148,6 +167,8 @@ You can also set up your machine and then save your default file with Ctrl+U com
 * **Unit system** - Metric or Imperial
 * **Work area** - if the operation has a larger area than this, you will get a warning in the info panel
 * **Feedrate minimum/maximum** - this will limit your feed speeds set up in the feedrate panel.
+
+___
 
 
 ## CAM chains panel
