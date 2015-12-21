@@ -1,4 +1,4 @@
-#Panel Descriptions#
+#Blendercam Panel Descriptions#
 ___
 ##CAM operations panel##
 ![CAM operations](https://cloud.githubusercontent.com/assets/648108/11920726/02b9abf8-a74d-11e5-8b2b-afbcf112387c.png)
