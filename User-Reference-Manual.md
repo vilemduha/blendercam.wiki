@@ -93,14 +93,18 @@ Stay low if possible - tries to not lift the cutter when going from 1 path to ot
 Protect vertical - when the angle of the path is above verticality limit, the move will be made vertical. this way vertical surfaces won't get a slope because of the distance between the path points.
 
 
-##CAM feedrate##
+##CAM feedrate panel##
+![CAM feedrate](https://cloud.githubusercontent.com/assets/648108/11921794/1fc1b318-a765-11e5-873b-8ded908201dc.png)
+
 * **feedrate/minute** - How much will the machine travel in 1 minute
 * **Plunge speed** - the feed speed gets reduced when the slope of the path is above the Plunge angle
 * **Spindle rpm** - spindle revolutions per minute
 
 
 
-##CAM cutter##
+##CAM cutter panel##
+![CAM cutter](https://cloud.githubusercontent.com/assets/648108/11921826/9261d466-a765-11e5-9f38-0b9d3629aff5.png)
+
 * **Tool number** - this parameter is exported with toolchange command
 * **Cutters** - supported types are now following:
 
@@ -113,7 +117,7 @@ Protect vertical - when the angle of the path is above verticality limit, the mo
 
 
 
-##CAM machine##
+##CAM machine panel##
 this panel sets up your machine and the settings are common in the whole file.
 You can also set up your machine and then save your default file with Ctrl+U command. This way you will always start with the settings you need.
 
@@ -123,5 +127,5 @@ You can also set up your machine and then save your default file with Ctrl+U com
 * **Feedrate minimum/maximum** - this will limit your feed speeds set up in the feedrate panel.
 
 
-##CAM chains##
+##CAM chains panel##
 this enables you to chain operations. It is usefull for simulating more operations, or exporting a chain of operations, if you have automatic toolchanger or use the same tool for several operations. 
