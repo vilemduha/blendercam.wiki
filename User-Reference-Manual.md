@@ -86,7 +86,7 @@ Detail of circles used for curve offsets - exactly what it says
 * **Depth from object** - takes object depth and sets up the total depth of the operation from it. Otherwise, you can use Operation depth to do the same manually.
 
 
-##CAM  material size and position panel##
+## CAM material size and position panel
 ![CAM material size and position](https://cloud.githubusercontent.com/assets/648108/11922410/063c73ee-a76d-11e5-8869-10e85288cfb5.png)
 ![CAM material size and position in 3D](https://cloud.githubusercontent.com/assets/648108/11922414/0b81bf30-a76d-11e5-97dc-52c7af356cf3.png)
 * **Estimate from model** - will assume the workpiece/material has the same size as the model, with radius around the model.
@@ -94,7 +94,7 @@ If not enabled then the Material origin and Material size are used in case when 
 * **Position object** - this will move the object to positive X and Y and negative Z so that it is fully in the work area and closest to the origin.
 
 
-##CAM movement panel##
+## CAM movement panel
 ![CAM Movement](https://cloud.githubusercontent.com/assets/648108/11921571/e58cfbba-a761-11e5-8a9b-b316f48cd678.png)
 
 * **Movement type** - is supported only for some of the strategies, sets up how the cutter moves into the material
@@ -110,7 +110,7 @@ If not enabled then the Material origin and Material size are used in case when 
 * **Protect vertical** - when the angle of the path is above verticality limit, the move will be made vertical. this way vertical surfaces won't get a slope because of the distance between the path points.
 
 
-##CAM feedrate panel##
+## CAM feedrate panel
 ![CAM feedrate](https://cloud.githubusercontent.com/assets/648108/11921794/1fc1b318-a765-11e5-873b-8ded908201dc.png)
 
 * **feedrate/minute** - How much will the machine travel in 1 minute
@@ -119,7 +119,7 @@ If not enabled then the Material origin and Material size are used in case when 
 
 
 
-##CAM cutter panel##
+## CAM cutter panel
 ![CAM cutter](https://cloud.githubusercontent.com/assets/648108/11921826/9261d466-a765-11e5-9f38-0b9d3629aff5.png)
 
 * **Tool number** - this parameter is exported with toolchange command
@@ -138,7 +138,7 @@ If not enabled then the Material origin and Material size are used in case when 
 
 
 
-##CAM machine panel##
+## CAM machine panel
 ![Cam machine](https://cloud.githubusercontent.com/assets/648108/11923628/b834aee0-a77c-11e5-9796-db13660286d5.png)
 
 This panel sets up your machine and the settings are common in the whole file.
@@ -150,5 +150,5 @@ You can also set up your machine and then save your default file with Ctrl+U com
 * **Feedrate minimum/maximum** - this will limit your feed speeds set up in the feedrate panel.
 
 
-##CAM chains panel##
+## CAM chains panel
 this enables you to chain operations. It is usefull for simulating more operations, or exporting a chain of operations, if you have automatic toolchanger or use the same tool for several operations. 
