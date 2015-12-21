@@ -62,7 +62,7 @@ Simulation sampling raster detail - same as sampling raster detail, but only for
 Detail of circles used for curve offsets - exactly what it says
 
 
-##CAM operation area##
+##CAM operation area panel##
 ![CAM Operation Area](https://cloud.githubusercontent.com/assets/648108/11921390/a79d882c-a75e-11e5-8af2-4c122b82cfcc.png)
 * **Use layers** - sets up layers for roughing. 
 * **Step down** - specifies thickness of the layers for roughing
@@ -72,13 +72,14 @@ Detail of circles used for curve offsets - exactly what it says
 * **Depth from object** - takes object depth and sets up the total depth of the operation from it. Otherwise, you can use Operation depth to do the same manually.
 
 
-##CAM  material size and position##
+##CAM  material size and position panel##
 * **Estimate from model** - will assume the workpiece has the same size as the model, with radius around model
 Material origin and Material size are used in case when the material is not the same as model.
 * **Position object** - this will move the object to positive X and Y and negative Z.
 
 
-##CAM movement##
+##CAM movement panel##
+![CAM Movement](https://cloud.githubusercontent.com/assets/648108/11921571/e58cfbba-a761-11e5-8a9b-b316f48cd678.png)
 Movement type - is supported only for some of the strategies, sets up how the cutter moves into the material
  Meander - sometimes also called ZigZag , this means you don't care which direction the cutter goes into the material. 
 Climb - the default movement, and mostly used when doing CNC machining. 
@@ -93,22 +94,22 @@ Protect vertical - when the angle of the path is above verticality limit, the mo
 
 
 ##CAM feedrate##
-feedrate/minute - How much will the machine travel in 1 minute
-Plunge speed - the feed speed gets reduced when the slope of the path is above the Plunge angle
-Spindle rpm - spindle revolutions per minute
+* **feedrate/minute** - How much will the machine travel in 1 minute
+* **Plunge speed** - the feed speed gets reduced when the slope of the path is above the Plunge angle
+* **Spindle rpm** - spindle revolutions per minute
 
 
 
 ##CAM cutter##
-Tool number - this parameter is exported with toolchange command
-Cutters - supported types are now following:
+* **Tool number** - this parameter is exported with toolchange command
+* **Cutters** - supported types are now following:
 
-Ball
-Cylinder
-V-carve - width is the maximum width of the cone. 
+  * Ball
+  * Cylinder
+  * V-carve - width is the maximum width of the cone. 
 
-##Cutter diameter##
-Cutter flutes - this parameter is used only for chipload computation
+* **Cutter diameter**
+* **Cutter flutes** - this parameter is used only for chipload computation
 
 
 
@@ -116,10 +117,10 @@ Cutter flutes - this parameter is used only for chipload computation
 this panel sets up your machine and the settings are common in the whole file.
 You can also set up your machine and then save your default file with Ctrl+U command. This way you will always start with the settings you need.
 
-Post processor - this defines the formating of the output file. If you machine is not in the list, you can try the Iso code, which is standardised g-code
-Unit system - Metric or Imperial
-Work area - if the operation has a larger area than this, you will get a warning in the info panel
-Feedrate minimum/maximum - this will limit your feed speeds set up in the feedrate panel.
+* **Post processor** - this defines the formating of the output file. If you machine is not in the list, you can try the Iso code, which is standardised g-code
+* **Unit system** - Metric or Imperial
+* **Work area** - if the operation has a larger area than this, you will get a warning in the info panel
+* **Feedrate minimum/maximum** - this will limit your feed speeds set up in the feedrate panel.
 
 
 ##CAM chains##
