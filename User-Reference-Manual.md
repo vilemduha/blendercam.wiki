@@ -30,8 +30,7 @@ This panel will show any trouble found during the computation, estimated operati
 
 
 ##CAM operation setup Panel##
-* **Strategy**
-sets one of the strategies.
+* **Strategy** sets one of the strategies.
 
 various strategies will combine these parameters:
   * **distance between toolpaths** - also called stepover in other applications
@@ -46,36 +45,40 @@ Dont merge outlines when cutting - for cutout strategy. Does never merge outline
   * **Use bridges** - for cutout operation, places automatically bridges by the rules set by options that will appear after this is enabled: width, height, minimum per curve, distance.
 
 ##CAM optimisation Panel##
+![Cam Optimization](https://cloud.githubusercontent.com/assets/648108/11921370/2e80619e-a75e-11e5-9469-4ba8de9ef775.png)
+
 This panel is crucial for performance of blenderCAM.
+
+* **Reduce path points** - reduces number of commands in the operation, so the resulting gcode is shorter and can run smoother on the machine
+  * **Reduction threshold in um** - points with smaller distance (in micrometers) to the path direction will be reduced
 
 * **Use exact mode** - exact mode is related to the strategies that are fully 3d - parallel, cross, block, spiral, circles, waterline, outlinefill, carve. It's a very important setting.
 
   * **Non exact mode:** In non-exact mode, an image is used to estimate the cutter offsets, and the Sampling raster detail is used to estimate the resolution of the image. Non exact mode is good for high poly meshes, several milions of polygons shouldn't be problem for it, but the sampling raster detail setting is crucial then. Memory overflow can happen if you use e.g. default blender cube that you have by startup, since the cube is 2 meter in size in blender units. For artistic use with high poly meshes, non exact mode is good for most of the cases. 
   * **Exact mode:** a real collision simulation is used, so the collisions are exact. But the speed goes down with increasing number of polygons. It is recommended in these situations: Your model is too big for the non exact mode, you need high precision, your model doesn't have too many faces.
 
-* **Reduce path points** - reduces number of commands in the operation, so the resulting gcode is shorter and can run smoother on the machine
-  * **Reduction threshold** - points with smaller distance to the path direction will be reduced
 * **Sampling raster detail** - this parameter is crucial for memory use and mainly speed of blender CAM. In non-exact mode, blenderCAM uses an image to compute the cutter offset positions. If the raster detail is 0.1mm, then a 10x10 cm object will use a 1000x1000 image. If the object size would be 1m, the image would be 10000 x 10000 pixels, which will probably fill the memory of your computer. Check your object size before computing operations.
 Simulation sampling raster detail - same as sampling raster detail, but only for simulation
 Detail of circles used for curve offsets - exactly what it says
 
 
-CAM operation area
-Use layers - sets up layers for roughing. 
-Step down - specifies thickness of the layers for roughing
-Ambient - how much space surrounding the object will be used for the milling
-all - a rectangular area will be used
-around - object silhouette will be used, with a radius specified by Ambient radius
-Depth from object - takes object depth and sets up the total depth of the operation from it. Otherwise, you can use Operation depth to do the same manually.
+##CAM operation area##
+![CAM Operation Area](https://cloud.githubusercontent.com/assets/648108/11921390/a79d882c-a75e-11e5-8af2-4c122b82cfcc.png)
+* **Use layers** - sets up layers for roughing. 
+* **Step down** - specifies thickness of the layers for roughing
+* **Ambient** - how much space surrounding the object will be used for the milling
+  * **all** - a rectangular area will be used
+  * **around** - object silhouette will be used, with a radius specified by Ambient radius
+* **Depth from object** - takes object depth and sets up the total depth of the operation from it. Otherwise, you can use Operation depth to do the same manually.
 
 
-CAM  material size and position
-Estimate from model - will assume the workpiece has the same size as the model, with radius around model
+##CAM  material size and position##
+* **Estimate from model** - will assume the workpiece has the same size as the model, with radius around model
 Material origin and Material size are used in case when the material is not the same as model.
-Position object - this will move the object to positive X and Y and negative Z.
+* **Position object** - this will move the object to positive X and Y and negative Z.
 
 
-CAM movement
+##CAM movement##
 Movement type - is supported only for some of the strategies, sets up how the cutter moves into the material
  Meander - sometimes also called ZigZag , this means you don't care which direction the cutter goes into the material. 
 Climb - the default movement, and mostly used when doing CNC machining. 
@@ -89,14 +92,14 @@ Stay low if possible - tries to not lift the cutter when going from 1 path to ot
 Protect vertical - when the angle of the path is above verticality limit, the move will be made vertical. this way vertical surfaces won't get a slope because of the distance between the path points.
 
 
-CAM feedrate
+##CAM feedrate##
 feedrate/minute - How much will the machine travel in 1 minute
 Plunge speed - the feed speed gets reduced when the slope of the path is above the Plunge angle
 Spindle rpm - spindle revolutions per minute
 
 
 
-CAM cutter
+##CAM cutter##
 Tool number - this parameter is exported with toolchange command
 Cutters - supported types are now following:
 
@@ -104,12 +107,12 @@ Ball
 Cylinder
 V-carve - width is the maximum width of the cone. 
 
-Cutter diameter
+##Cutter diameter##
 Cutter flutes - this parameter is used only for chipload computation
 
 
 
-CAM machine
+##CAM machine##
 this panel sets up your machine and the settings are common in the whole file.
 You can also set up your machine and then save your default file with Ctrl+U command. This way you will always start with the settings you need.
 
@@ -119,5 +122,5 @@ Work area - if the operation has a larger area than this, you will get a warning
 Feedrate minimum/maximum - this will limit your feed speeds set up in the feedrate panel.
 
 
-CAM chains
+##CAM chains##
 this enables you to chain operations. It is usefull for simulating more operations, or exporting a chain of operations, if you have automatic toolchanger or use the same tool for several operations. 
