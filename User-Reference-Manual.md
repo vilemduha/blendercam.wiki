@@ -73,9 +73,11 @@ Detail of circles used for curve offsets - exactly what it says
 
 
 ##CAM  material size and position panel##
-* **Estimate from model** - will assume the workpiece has the same size as the model, with radius around model
-Material origin and Material size are used in case when the material is not the same as model.
-* **Position object** - this will move the object to positive X and Y and negative Z.
+![CAM material size and position](https://cloud.githubusercontent.com/assets/648108/11922410/063c73ee-a76d-11e5-8869-10e85288cfb5.png)
+![CAM material size and position in 3D](https://cloud.githubusercontent.com/assets/648108/11922414/0b81bf30-a76d-11e5-97dc-52c7af356cf3.png)
+* **Estimate from model** - will assume the workpiece/material has the same size as the model, with radius around the model.
+If not enabled then the Material origin and Material size are used in case when the material/workpiece is not the same as the model.  The 3D view will show the machine work area with a hashed outline and the material size and position will be a lighter grey.  The material object is not selectable in the 3D view but can be selected in the Outliner and has the name CAM_material.
+* **Position object** - this will move the object to positive X and Y and negative Z so that it is fully in the work area and closest to the origin.
 
 
 ##CAM movement panel##
