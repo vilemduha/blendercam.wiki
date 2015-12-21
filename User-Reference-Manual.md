@@ -118,13 +118,16 @@ If not enabled then the Material origin and Material size are used in case when 
   * Sphere
   * Custom - experimental 
 
-* **Cutter diameter**
-* **Cutter flutes** - this parameter is used only for chipload computation
+* **Cutter diameter** - The exact diameter of the cutting tool.  This is used for calculating tool paths.  For a v-bit its the maximum diameter of the bit.
+* **Cutter flutes** - this parameter is used only for chipload computation.
+* **Tool description** - A description of the tool.  Currently this is not used for anything.  
 
 
 
 ##CAM machine panel##
-this panel sets up your machine and the settings are common in the whole file.
+![Cam machine](https://cloud.githubusercontent.com/assets/648108/11923628/b834aee0-a77c-11e5-9796-db13660286d5.png)
+
+This panel sets up your machine and the settings are common in the whole file.
 You can also set up your machine and then save your default file with Ctrl+U command. This way you will always start with the settings you need.
 
 * **Post processor** - this defines the formating of the output file. If you machine is not in the list, you can try the Iso code, which is standardised g-code
