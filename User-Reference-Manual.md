@@ -10,7 +10,9 @@ ___
 
 * **Operation name** - Select this field to change the name of the currently selected operation.
 
-* **File name** - Name of the gcode file. The file extension used will be determined by the g-code post processor selected.  If enabled, the file will be automatically saved after the computation of the operation, in the same folder where you save the project.
+* **File name** - Name of the gcode file. The file extension used will be determined by the g-code post processor selected.
+
+* **Auto export** - If enabled, the file will be automatically saved after the computation of the operation, in the same folder where you save the project.
 
 * **Source of data** - This can be either 1 object, a group of objects, or an image.
 
@@ -32,28 +34,28 @@ This panel will show any trouble found during the computation, estimated operati
 sets one of the strategies.
 
 various strategies will combine these parameters:
-* **distance between toolpaths** - also called stepover in other applications
-distance along toolpaths - how dense will be the operation path. This can influence accuracy of the machining.
-angle of paths - this rotates the parallel and cross strategies by the specified amount. Note that e.g. rotating by 90 changes the basic axis from X to Y
-parallel step back - this function is only for finishing pass, where you still have to cut some substantial amount of material, and want also to save the cutter. If you set up to climb movement, it goes with climb into material, then goes in the other direction one step back - this uses the back movement of the machine for finishing the surface. Note that this also means the cutting into material will happen with a rate which is 2x of distance between toolpaths If you don't know what this all means, don't use this function.
-Skin - usefull for roughing, leaves a layer on the surface for finishing
-Inverse milling - used if you want to mill a form directly from positive of the object. Does not work in exact mode. only works for 3 axis strategies.
-Direction - for block and spiral strategy, decides if the path progresses from inside or from outside
-Carve depth - decides how deep below the surface will go the carve operation
+  * **distance between toolpaths** - also called stepover in other applications
+  * **distance along toolpaths** - how dense will be the operation path. This can influence accuracy of the machining.
+  * **angle of paths** - this rotates the parallel and cross strategies by the specified amount. Note that e.g. rotating by 90 changes the basic axis from X to Y
+  * **parallel step back** - this function is only for finishing pass, where you still have to cut some substantial amount of material, and want also to save the cutter. If you set up to climb movement, it goes with climb into material, then goes in the other direction one step back - this uses the back movement of the machine for finishing the surface. Note that this also means the cutting into material will happen with a rate which is 2x of distance between toolpaths If you don't know what this all means, don't use this function.
+  * **Skin** - usefull for roughing, leaves a layer on the surface for finishing
+  * **Inverse milling** - used if you want to mill a form directly from positive of the object. Does not work in exact mode. only works for 3 axis strategies.
+  * **Direction** - for block and spiral strategy, decides if the path progresses from inside or from outside
+  * **Carve depth** - decides how deep below the surface will go the carve operation
 Dont merge outlines when cutting - for cutout strategy. Does never merge outlines - this results into cutting in the object area! It is usefull when milling PCBs, where you don't need exact shape but need to separate areas with engraving.
-Use bridges - for cutout operation, places automatically bridges by the rules set by options that will appear after this is enabled: width, height, minimum per curve, distance.
+  * **Use bridges** - for cutout operation, places automatically bridges by the rules set by options that will appear after this is enabled: width, height, minimum per curve, distance.
 
-CAM optimisation
-this panel is crucial for performance of blenderCAM.
+##CAM optimisation Panel##
+This panel is crucial for performance of blenderCAM.
 
-Use exact mode - exact mode is related to the strategies that are fully 3d - parallel, cross, block, spiral, circles, waterline, outlinefill, carve. It's a very important setting.
+* **Use exact mode** - exact mode is related to the strategies that are fully 3d - parallel, cross, block, spiral, circles, waterline, outlinefill, carve. It's a very important setting.
 
-Non exact mode: In non-exact mode, an image is used to estimate the cutter offsets, and the Sampling raster detail is used to estimate the resolution of the image. Non exact mode is good for high poly meshes, several milions of polygons shouldn't be problem for it, but the sampling raster detail setting is crucial then. Memory overflow can happen if you use e.g. default blender cube that you have by startup, since the cube is 2 meter in size in blender units. For artistic use with high poly meshes, non exact mode is good for most of the cases. 
-Exact mode: a real collision simulation is used, so the collisions are exact. But the speed goes down with increasing number of polygons. It is recommended in these situations: Your model is too big for the non exact mode, you need high precision, your model doesn't have too many faces.
+  * **Non exact mode:** In non-exact mode, an image is used to estimate the cutter offsets, and the Sampling raster detail is used to estimate the resolution of the image. Non exact mode is good for high poly meshes, several milions of polygons shouldn't be problem for it, but the sampling raster detail setting is crucial then. Memory overflow can happen if you use e.g. default blender cube that you have by startup, since the cube is 2 meter in size in blender units. For artistic use with high poly meshes, non exact mode is good for most of the cases. 
+  * **Exact mode:** a real collision simulation is used, so the collisions are exact. But the speed goes down with increasing number of polygons. It is recommended in these situations: Your model is too big for the non exact mode, you need high precision, your model doesn't have too many faces.
 
-Reduce path points - reduces number of commands in the operation, so the resulting gcode is shorter and can run smoother on the machine
-Reduction threshold - points with smaller distance to the path direction will be reduced
-Sampling raster detail - this parameter is crucial for memory use and mainly speed of blender CAM. In non-exact mode, blenderCAM uses an image to compute the cutter offset positions. If the raster detail is 0.1mm, then a 10x10 cm object will use a 1000x1000 image. If the object size would be 1m, the image would be 10000 x 10000 pixels, which will probably fill the memory of your computer. Check your object size before computing operations.
+* **Reduce path points** - reduces number of commands in the operation, so the resulting gcode is shorter and can run smoother on the machine
+  * **Reduction threshold** - points with smaller distance to the path direction will be reduced
+* **Sampling raster detail** - this parameter is crucial for memory use and mainly speed of blender CAM. In non-exact mode, blenderCAM uses an image to compute the cutter offset positions. If the raster detail is 0.1mm, then a 10x10 cm object will use a 1000x1000 image. If the object size would be 1m, the image would be 10000 x 10000 pixels, which will probably fill the memory of your computer. Check your object size before computing operations.
 Simulation sampling raster detail - same as sampling raster detail, but only for simulation
 Detail of circles used for curve offsets - exactly what it says
 
