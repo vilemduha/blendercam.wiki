@@ -108,9 +108,12 @@ Protect vertical - when the angle of the path is above verticality limit, the mo
 * **Tool number** - this parameter is exported with toolchange command
 * **Cutters** - supported types are now following:
 
-  * Ball
+  * Ballnose
   * Cylinder
-  * V-carve - width is the maximum width of the cone. 
+  * V-carve - width is the maximum width of the cone.
+  * End
+  * Sphere
+  * Custom - experimental 
 
 * **Cutter diameter**
 * **Cutter flutes** - this parameter is used only for chipload computation
