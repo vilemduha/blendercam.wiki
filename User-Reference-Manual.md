@@ -1,9 +1,20 @@
 #Blendercam Panel Descriptions
 ___
-* [CAM operations panel](#cam-operations-panel)
-* [CAM info and Warnings Panel](#cam-info-and-warnings-panel)
+* [CAM operations](#cam-operations-panel)
+* [CAM info and Warnings](#cam-info-and-warnings-panel)
+* [CAM operation setup](#cam-operation-setup-panel)
+* [CAM optimisation](#cam-optimisation-panel)
+* [CAM operation area](#cam-operation-area-panel)
+* [CAM material size and position](#cam-material-size-and-position-panel)
+* [CAM movement](#cam-movement-panel)
+* [CAM feedrate](#cam-feedrate-panel)
+* [CAM cutter](#cam-cutter-panel)
+* [CAM machine](#cam-machine-panel)
+* [CAM chains](#cam-chains-panel)
 
-## CAM operations panel
+___
+
+## CAM operations Panel
 ![CAM operations](https://cloud.githubusercontent.com/assets/648108/11920726/02b9abf8-a74d-11e5-8b2b-afbcf112387c.png)
 * **Calculate path** - This calculates the operation which is currently selected in the cam operations list. The Button will stay selected until the calculation is completed.
 
@@ -65,7 +76,7 @@ Simulation sampling raster detail - same as sampling raster detail, but only for
 Detail of circles used for curve offsets - exactly what it says
 
 
-##CAM operation area panel##
+## CAM operation area panel
 ![CAM Operation Area](https://cloud.githubusercontent.com/assets/648108/11921390/a79d882c-a75e-11e5-8af2-4c122b82cfcc.png)
 * **Use layers** - sets up layers for roughing. 
 * **Step down** - specifies thickness of the layers for roughing
