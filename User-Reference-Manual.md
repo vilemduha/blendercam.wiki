@@ -1,6 +1,9 @@
-#Blendercam Panel Descriptions#
+#Blendercam Panel Descriptions
 ___
-##CAM operations panel##
+* [CAM operations panel](#CAM operations panel)
+* [CAM info and Warnings Panel](#CAM info and Warnings Panel)
+
+## CAM operations panel
 ![CAM operations](https://cloud.githubusercontent.com/assets/648108/11920726/02b9abf8-a74d-11e5-8b2b-afbcf112387c.png)
 * **Calculate path** - This calculates the operation which is currently selected in the cam operations list. The Button will stay selected until the calculation is completed.
 
@@ -23,13 +26,13 @@ ___
   * **Image** - Open an image, put the name here.
 
 
-##CAM info and Warnings Panel##
+## CAM info and Warnings Panel
 ![Cam Info & warnings](https://cloud.githubusercontent.com/assets/648108/11920728/0c714c8c-a74d-11e5-9e35-8bbf67ccbc1a.png)
 
 This panel will show any trouble found during the computation, estimated operation time, and chipload data
 
 
-##CAM operation setup Panel##
+## CAM operation setup Panel
 * **Strategy** sets one of the strategies.
 
 various strategies will combine these parameters:
@@ -44,7 +47,7 @@ various strategies will combine these parameters:
 Dont merge outlines when cutting - for cutout strategy. Does never merge outlines - this results into cutting in the object area! It is usefull when milling PCBs, where you don't need exact shape but need to separate areas with engraving.
   * **Use bridges** - for cutout operation, places automatically bridges by the rules set by options that will appear after this is enabled: width, height, minimum per curve, distance.
 
-##CAM optimisation Panel##
+## CAM optimisation Panel
 ![Cam Optimization](https://cloud.githubusercontent.com/assets/648108/11921370/2e80619e-a75e-11e5-9469-4ba8de9ef775.png)
 
 This panel is crucial for performance of blenderCAM.
