@@ -11,3 +11,5 @@ The second step is to tell blender to also search an alternate path for addons.
   * **3** - select the file button on the **Scripts** input field and select the path to your *blendercam/scripts* directory
   * **4** - select **Save User Setting**
   * **5** - restart Blender
+
+The third step is to enable the Blendercam addon.
