@@ -49,11 +49,11 @@ ___
 
 ## CAM operation setup Panel
 * **Strategy** sets one of the strategies.
-  * **Parallel**
+  * **Parallel** ![Parallel](https://cloud.githubusercontent.com/assets/648108/12060345/06788c24-af44-11e5-98e9-ad751931cff5.jpg)
   * **Pocket**
   * **Profile(Cutout)** cutout a silhouete using optional offset.
   * **Drill**
-  * **Cross**
+  * **Cross** ![cross](https://cloud.githubusercontent.com/assets/648108/12060346/09352832-af44-11e5-883d-bc7b794624bf.jpg)
   * **Block**
   * **Spiral**
   * **Circles**
