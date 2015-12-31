@@ -49,6 +49,24 @@ ___
 
 ## CAM operation setup Panel
 * **Strategy** sets one of the strategies.
+  * **Parallel**
+  * **Pocket**
+  * **Profile(Cutout)** cutout a silhouete using optional offset.
+  * **Drill**
+  * **Cross**
+  * **Block**
+  * **Spiral**
+  * **Circles**
+  * **Outline Fill**
+  * **Carve**
+
+* **Experimental Strategies**
+  * **Projected Curve**
+  * **Medial axis** used for v-carve.  Works great for lettering, calligraphy.  Use a v, ball, or round nose cutter.
+  * **Crazy Path**
+  * **Pencil**
+  * **Curve to Path**
+  * **Waterline**
 
 various strategies will combine these parameters:
   * **distance between toolpaths** - also called stepover in other applications
