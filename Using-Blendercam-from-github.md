@@ -12,4 +12,11 @@ The second step is to tell blender to also search an alternate path for addons.
   * **4** - select **Save User Setting**
   * **5** - restart Blender
 
-The third step is to enable the Blendercam addon.
+The third step is to enable the Blendercam add-on.
+![enable addon](https://cloud.githubusercontent.com/assets/648108/12068363/350bbc2a-afe2-11e5-94c6-b9a26ae60d10.png)
+  * **1** - select **User Preference** panel
+  * **2** - select **Add-ons** tab
+  * **3** - select **Scene** category
+  * **4** - enable the CAM addon by left click on the check box
+  * **4a** - the file path should match your Blendercam git path
+  * **5** - Optional: you can enable the experimental features 
