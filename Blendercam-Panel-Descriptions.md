@@ -17,7 +17,8 @@ ___
 
 ## Enter CAM mode
 All of the CAM panels are found in the Render Data settings.
-* To put blender into CAM mode do the following. The Blendercam add-on must be enabled already.        
+* To put blender into CAM mode do the following. The Blendercam add-on must be enabled already. See [Enable Blendercam add-on](Using-Blendercam-from-github#enable-blendercam-add-on)
+       
 ![CAM mode](https://cloud.githubusercontent.com/assets/648108/12069143/49b18758-aff7-11e5-8687-c0932ff6d45d.png)
   * **1** - select **Blender CAM** as the render engine 
 ![engine select](https://cloud.githubusercontent.com/assets/648108/12068843/657a5bd6-afed-11e5-9222-f6064fa241d6.png)
