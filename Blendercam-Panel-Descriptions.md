@@ -24,7 +24,7 @@ ___
 
 * **Operation name** - Select this field to change the name of the currently selected operation.
 
-* **File name** - Name of the gcode file. The file extension used will be determined by the g-code post processor selected.
+* **File name** - Name of the gcode file. The file extension used will be determined by the g-code post processor selected. See [Cam Machine panel](#cam-machine-panel) for setting post procesor.
 
 * **Auto export** - If enabled, the file will be automatically saved after the computation of the operation, in the same folder where you save the project.
 
