@@ -1,9 +1,6 @@
 # Blendercam Panel Descriptions
 
-All of the CAM panels are found in the Render Data settings.
-![CAM panels](https://cloud.githubusercontent.com/assets/648108/12069143/49b18758-aff7-11e5-8687-c0932ff6d45d.png)
-
-___
+* [Enter CAM mode](#enter-cam-mode)
 * [CAM operations](#cam-operations-panel)
 * [CAM info and Warnings](#cam-info-and-warnings-panel)
 * [CAM operation setup](#cam-operation-setup-panel)
@@ -15,6 +12,17 @@ ___
 * [CAM cutter](#cam-cutter-panel)
 * [CAM machine](#cam-machine-panel)
 * [CAM chains](#cam-chains-panel)
+
+___
+
+## Enter CAM mode
+All of the CAM panels are found in the Render Data settings.
+* To put blender into CAM mode do the following. The Blendercam add-on must be enabled already.        
+![CAM mode](https://cloud.githubusercontent.com/assets/648108/12069143/49b18758-aff7-11e5-8687-c0932ff6d45d.png)
+  * **1** select **Blender CAM** as the render engine 
+![engine select](https://cloud.githubusercontent.com/assets/648108/12068843/657a5bd6-afed-11e5-9222-f6064fa241d6.png)
+  * **2** select the **Properties** editor
+  * **3** select the **Render** data in order to see the CAM panels
 
 ___
 
