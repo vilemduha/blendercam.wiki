@@ -1,4 +1,8 @@
 # Blendercam Panel Descriptions
+
+All of the CAM panels are found in the Render Data settings.
+![CAM panels](https://cloud.githubusercontent.com/assets/648108/12069143/49b18758-aff7-11e5-8687-c0932ff6d45d.png)
+
 ___
 * [CAM operations](#cam-operations-panel)
 * [CAM info and Warnings](#cam-info-and-warnings-panel)
