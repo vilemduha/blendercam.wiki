@@ -48,7 +48,7 @@ ___
 
 
 ## CAM operation setup Panel
-* **Strategy** sets one of the strategies.
+* ![Strategy](https://cloud.githubusercontent.com/assets/648108/12069413/f13c87e6-b003-11e5-83a5-689f63d06b59.png)**Strategy** sets one of the strategies.
   * ![Parallel](https://cloud.githubusercontent.com/assets/648108/12060345/06788c24-af44-11e5-98e9-ad751931cff5.jpg) **Parallel** Parallel paths at any angle
   * ![pocket](https://cloud.githubusercontent.com/assets/648108/12060355/1e75aad2-af44-11e5-92a3-08d7fbd1c3c2.jpg) **Pocket**
   * ![profile cutout](https://cloud.githubusercontent.com/assets/648108/12060354/1c435732-af44-11e5-9d7e-8a58d837c882.jpg) **Profile(Cutout)** cutout a silhouete using optional offset.
