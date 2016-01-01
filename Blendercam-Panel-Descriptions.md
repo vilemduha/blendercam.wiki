@@ -26,16 +26,18 @@ ___
 
 * **File name** - Name of the gcode file. The file extension used will be determined by the g-code post processor selected. See [Cam Machine panel](#cam-machine-panel) for setting post procesor.
 
-* **Auto export** - If enabled, the file will be automatically saved after the computation of the operation, in the same folder where you save the project.
+* **Auto export** - If enabled, the g-code will be automatically generate and saved to the file after the computation of the operation, in the same folder where you saved the project or blend file.
 
 * **Source of data** - This can be either 1 object, a group of objects, or an image.
 
-  * **Object** - Select the object. write it's name in the field, it should auto-complete and give a list of objects to select from.
+  * **Object** - a Blender object.  This could be a mesh, or a curve. 
 
-  * **Group** - Select all objects you want to use, and hit Ctrl+G to create a new group. Then type name of the group in the field(Group will be the name of the first group you create).
+  * **Group** - Objects in a group.  Select all objects you want to use, and hit Ctrl+G to create a new group. Then type name of the group in the field(Group will be the name of the first group you create).
 
-  * **Image** - Open an image, put the name here.
+  * **Image** - Open an image that will be used as a height/depth map.
 
+* **Object** - the blender object that will be used in the CAM operation. Select the object from a drop down list. Write it's name in the field, it should auto-complete and give a list of objects to select from. 
+**NOTE:** if you change the objects name later on then you must also change it here.  The field will turn red if the object can not be found.
 ___
 
 
