@@ -8,7 +8,7 @@ Install dependecies:
 
     sudo aptitude install libboost-dev libomp-dev libpython-dev python-dev python-vtk6 g++ cmake
 
-Get newest OpenCAMLib from repository(there's a problem with camvtk.py and vtk6, I'll upload new version later today):
+Get newest OpenCAMLib from repository(this version is patched for VTK6 compatibility):
 
     git clone https://github.com/ksuprynowicz/opencamlib.git
 
