@@ -46,7 +46,7 @@ Operator Options:
 ## Silhouette Offset
 ![Silhouette Offset](https://cloud.githubusercontent.com/assets/648108/12375482/ddd63e2e-bc9a-11e5-9409-9f9cddfe12a6.png)
 
-This operator finds the silhouette of objects(meshes, curves just get converted) and offsets it.
+This operator finds the silhouette of objects(meshes, text, curves just get converted) and offsets it.
 
 Operator Options:
   * **offset** - tool diameter to use for the offset
