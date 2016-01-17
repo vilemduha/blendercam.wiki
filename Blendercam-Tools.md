@@ -1,4 +1,4 @@
-Blendercam has a number of curve operators that will modify curves to make them better suited to CAM operations. They can be found in the Tool Shelf Panel located on the left of the 3D view editor. 
+Blendercam has a number of curve operators that will modify selected curves to make them better suited to CAM operations. They can be found in the Tool Shelf Panel located on the left of the 3D view editor. The operators create new curves which can then be used in CAM operations.
 
 * [View Tool Shelf](#view-tool-shelf)
 * [View Blendercam Tools](#view-blendercam-tools)
@@ -22,20 +22,20 @@ If the Tool Shelf is not visible on the left of the 3D view then use the short c
 ## Curve Boolean
 ![Boolean](https://cloud.githubusercontent.com/assets/648108/12375526/ef6a969c-bc9c-11e5-8156-0f5364d8c87f.png)![Boolean difference](https://cloud.githubusercontent.com/assets/648108/12375547/bbb5ee86-bc9d-11e5-90ba-b0b40045cc6c.png)![Boolean Intersect](https://cloud.githubusercontent.com/assets/648108/12375548/be252718-bc9d-11e5-85ea-da4878ff0ef1.png)
 
-Perform a Boolean operation on two curves.  The Boolean operations that can be performed are:
+Perform a Boolean operation on two or more curves. A new curve is created.  The Boolean operations that can be performed are:
   * Union - 
-  * Difference - subtract the first curve from the last selected.
+  * Difference - subtract the first selected curve(s) from the last selected.
   * Intersect -
 
 ## Intarsion
 ![intarsion](https://cloud.githubusercontent.com/assets/648108/12375442/034da3ba-bc99-11e5-8248-f9604108f1a3.png)
 
-Makes a curve cuttable from both the inside and outside.  This is useful for [intarsia](https://en.wikipedia.org/wiki/Intarsia), inlays, and joints.  All sharp edges are rounded over using the cutter diameter. Works on mesh, text, and curve objects.
+Makes a new curve that is cuttable from both the inside and outside.  This is useful for [intarsia](https://en.wikipedia.org/wiki/Intarsia), inlays, and joints.  All sharp edges are rounded over using the cutter diameter. Works on mesh, text, and curve objects.
 
 ## Add Overcuts
 ![Add Overcuts](https://cloud.githubusercontent.com/assets/648108/12375365/318df7d8-bc95-11e5-953f-58e23f85c419.png)
 
-Adds overcuts for slots/inserts.  Works on text and curve objects.
+Adds overcuts for slots/inserts and creates a new curve.  Works on text and curve objects.
 
 Operator Options:
   * **diameter** - tool diameter to use for the overcut
@@ -46,7 +46,7 @@ Operator Options:
 ## Silhouette Offset
 ![Silhouette Offset](https://cloud.githubusercontent.com/assets/648108/12375482/ddd63e2e-bc9a-11e5-9409-9f9cddfe12a6.png)
 
-This operator finds the silhouette of objects(meshes, text, curves just get converted) and offsets it.
+This operator finds the silhouette of objects(meshes, text, curves just get converted) and offsets it and creates a new curve.
 
 Operator Options:
   * **offset** - tool diameter to use for the offset
