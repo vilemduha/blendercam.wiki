@@ -29,7 +29,14 @@ Perform a Boolean operation on two curves.  The Boolean operations that can be p
 Makes a curve cuttable from both the inside and outside.  This is useful for [intarsia](https://en.wikipedia.org/wiki/Intarsia), inlays, and joints.  All sharp edges are rounded over using the cutter diameter. Only works on curves.
 
 ## Add Overcuts
-Adds overcuts for slots.
+![Add Overcuts](https://cloud.githubusercontent.com/assets/648108/12375365/318df7d8-bc95-11e5-953f-58e23f85c419.png)
+
+Adds overcuts for slots/inserts.
+Operator Options:
+  * **diameter** - tool diameter to use for the overcut
+  * **threshold** - the minimum angle that an overcut is applied. 
+  * **Outer polygons** -
+  * **Invert** - 
 
 ## Silhouette Offset
 This operator finds the silhouette of objects(meshes, curves just get converted) and offsets it.
