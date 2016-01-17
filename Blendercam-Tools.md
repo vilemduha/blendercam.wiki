@@ -20,10 +20,12 @@ If the Tool Shelf is not visible on the left of the 3D view then use the short c
 * **2** - Select the expansion arrow to see the tool buttons available.
 
 ## Curve Boolean
+![Boolean](https://cloud.githubusercontent.com/assets/648108/12375526/ef6a969c-bc9c-11e5-8156-0f5364d8c87f.png)![Boolean difference](https://cloud.githubusercontent.com/assets/648108/12375547/bbb5ee86-bc9d-11e5-90ba-b0b40045cc6c.png)![Boolean Intersect](https://cloud.githubusercontent.com/assets/648108/12375548/be252718-bc9d-11e5-85ea-da4878ff0ef1.png)
+
 Perform a Boolean operation on two curves.  The Boolean operations that can be performed are:
-  * Union
-  * Difference
-  * Intersect
+  * Union - 
+  * Difference - subtract the first curve from the last selected.
+  * Intersect -
 
 ## Intarsion
 ![intarsion](https://cloud.githubusercontent.com/assets/648108/12375442/034da3ba-bc99-11e5-8248-f9604108f1a3.png)
