@@ -53,3 +53,4 @@ Operator Options:
 
 ## C-Remove Doubles
 Curve remove doubles - warning, removes beziers!
+This operator will convert the curve to a mesh, perform remove doubles on the mesh, and then convert it back to a curve.  This can be used to fix curves that are imported into Blender from other applications i.e. stl, dxf, that may have overlapping control points in the curve which can be a problem when calculating an operation.
