@@ -197,7 +197,7 @@ ___
 This panel sets up your machine and the settings are common in the whole file.
 You can also set up your machine and then save your default file with Ctrl+U command. This way you will always start with the settings you need.
 
-* **Post processor** - this defines the formating of the output file. If you machine is not in the list, you can try the Iso code, which is standardised g-code
+* **Post processor** - ![post processor](https://cloud.githubusercontent.com/assets/648108/12439960/f07c73da-bf0c-11e5-93ed-49bff1d6eb03.png)this defines the formating of the output file. If you machine is not in the list, you can try the Iso code, which is standardised g-code
 * **Unit system** - Metric or Imperial
 * **Work area** - if the operation has a larger area than this, you will get a warning in the info panel
 * **Feedrate minimum/maximum** - this will limit your feed speeds set up in the feedrate panel.
