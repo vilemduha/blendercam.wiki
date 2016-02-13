@@ -8,6 +8,8 @@ Install dependecies:
 
     sudo aptitude install libboost-dev libomp-dev libpython-dev python-dev python-vtk6 g++ cmake blender python3-numpy python3-shapely git libboost-python-dev
 
+For Debian Jessie you have to replace libomp-dev with libiomp-dev (libomp-dev is not in stable yet)
+
 Get newest OpenCAMLib from repository(this version is patched for VTK6 compatibility):
 
     git clone https://github.com/ksuprynowicz/opencamlib.git
