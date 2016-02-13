@@ -10,6 +10,14 @@ Install dependecies:
 
 For Debian Jessie you have to replace libomp-dev with libiomp-dev (libomp-dev is not in stable yet)
 
+Then get BlenderCAM:
+
+    git clone https://github.com/vilemnovak/blendercam.git
+
+Then you have to run Blender from your distribution and set 'Scripts' directory in 'User preferences/File' to /home/yourusername/blendercam/scripts/
+
+After restarting Blender BlenderCAM will be available in 'User preferences/Addons'.
+
 Get newest OpenCAMLib from repository(this version is patched for VTK6 compatibility):
 
     git clone https://github.com/ksuprynowicz/opencamlib.git
