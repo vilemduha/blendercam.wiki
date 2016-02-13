@@ -6,7 +6,7 @@ Building from source on Debian GNU/Linux (probably also Ubuntu):
 
 Install dependecies:
 
-    sudo aptitude install libboost-dev libomp-dev libpython-dev python-dev python-vtk6 g++ cmake blender python3-numpy python3-shapely git
+    sudo aptitude install libboost-dev libomp-dev libpython-dev python-dev python-vtk6 g++ cmake blender python3-numpy python3-shapely git libboost-python-dev
 
 Get newest OpenCAMLib from repository(this version is patched for VTK6 compatibility):
 
