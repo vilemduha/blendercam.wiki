@@ -30,6 +30,10 @@ Get newest OpenCAMLib from repository(this version is patched for VTK6 compatibi
 
     git clone https://github.com/ksuprynowicz/opencamlib.git
 
+If your system has VTK5, clone original OpenCAMLib instead:
+
+    git clone https://github.com/ksuprynowicz/opencamlib.git
+
 Configure and compile:
 
     mkdir opencamlib/build
