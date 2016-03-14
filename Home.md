@@ -1,5 +1,7 @@
 # Welcome to the blendercam wiki!
 
+![BlenderCAM](http://i.imgur.com/4W5y3qE.png)
+
 ![Blendercam](https://cloud.githubusercontent.com/assets/648108/12375710/7a24b868-bca6-11e5-99a8-8c8c02e89724.png)
 
 Blender CAM is an open source solution for artistic CAM - Computer aided machining - a g-code generation tool.
