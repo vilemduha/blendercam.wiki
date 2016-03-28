@@ -67,7 +67,7 @@ ___
   * ![Parallel](https://cloud.githubusercontent.com/assets/648108/12060345/06788c24-af44-11e5-98e9-ad751931cff5.jpg) **Parallel** Parallel paths at any angle
   * ![pocket](https://cloud.githubusercontent.com/assets/648108/12060355/1e75aad2-af44-11e5-92a3-08d7fbd1c3c2.jpg) **Pocket**
   * ![profile cutout](https://cloud.githubusercontent.com/assets/648108/12060354/1c435732-af44-11e5-9d7e-8a58d837c882.jpg) **Profile(Cutout)** cutout a silhouete using optional offset.
-  * ![drill](https://cloud.githubusercontent.com/assets/648108/12060356/2071cd3e-af44-11e5-8797-bf8b83d7b74c.jpg) **Drill** this detects circles or squares in any 2d curve and converts these into drill operation.
+  * ![drill](https://cloud.githubusercontent.com/assets/648108/12060356/2071cd3e-af44-11e5-8797-bf8b83d7b74c.jpg) **Drill** this detects circles or squares in any 2d curve and converts these into a drill operation.  Supports peck drilling if layers are enabled.
   * ![cross](https://cloud.githubusercontent.com/assets/648108/12060346/09352832-af44-11e5-883d-bc7b794624bf.jpg) **Cross** 
   * ![block](https://cloud.githubusercontent.com/assets/648108/12060348/0cd83dbc-af44-11e5-8415-78e6e8a541df.jpg) **Block**
   * ![spiral](https://cloud.githubusercontent.com/assets/648108/12060350/10607d3c-af44-11e5-9286-9590aaac1916.jpg) **Spiral** best suited for coins or other circular objects
@@ -92,7 +92,7 @@ various strategies will combine these parameters:
   * **Inverse milling** - used if you want to mill a form directly from positive of the object. Does not work in exact mode. only works for 3 axis strategies.
   * **Direction** - for block and spiral strategy, decides if the path progresses from inside or from outside
   * **Carve depth** - decides how deep below the surface will go the carve operation
-Dont merge outlines when cutting - for cutout strategy. Does never merge outlines - this results into cutting in the object area! It is usefull when milling PCBs, where you don't need exact shape but need to separate areas with engraving.
+  * **Don't merge outlines when cutting** - for cutout strategy. Does not merge outlines - this results into cutting in the object area! It is usefull when milling PCBs, where you don't need exact shape but need to separate areas with engraving.
   * **Use bridges** - for cutout operation, places automatically bridges by the rules set by options that will appear after this is enabled: width, height, minimum per curve, distance.
 
 ___
