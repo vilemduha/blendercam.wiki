@@ -112,8 +112,10 @@ This panel is crucial for performance of blenderCAM.
   * **Exact mode:** a real collision simulation is used, so the collisions are exact. But the speed goes down with increasing number of polygons. It is recommended in these situations: Your model is too big for the non exact mode, you need high precision, your model doesn't have too many faces.
 
 * **Sampling raster detail** - this parameter is crucial for memory use and mainly speed of blender CAM. In non-exact mode, blenderCAM uses an image to compute the cutter offset positions. If the raster detail is 0.1mm, then a 10x10 cm object will use a 1000x1000 image. If the object size would be 1m, the image would be 10000 x 10000 pixels, which will probably fill the memory of your computer. Check your object size before computing operations.
-Simulation sampling raster detail - same as sampling raster detail, but only for simulation
-Detail of circles used for curve offsets - exactly what it says
+
+* **Simulation sampling raster detail** - same as sampling raster detail, but only for simulation
+
+* **Detail of circles used for curve offsets** - exactly what it says
 
 ___
 
