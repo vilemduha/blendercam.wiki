@@ -10,8 +10,10 @@ The easiest way to install is not to install but tell Blender where to find the 
 * [Updating Blendercam](#updating-blendercam)
 
 ## Dependencies
-* Blendercam requires Shapely and Numpy to be installed to the site packages of Blender Python (python3 !).  
-`apt install python3-shapely python3-numpy`  
+* Blendercam requires Shapely(ver >= 1.5) and Numpy to be installed to the site packages of Blender Python (python3 !).  
+`apt install python3-shapely python3-numpy`
+
+**Note:** if you are using a Blender with a bundled Python then shapely and numpy must be installed in the site-packages directory of the bundled python.
 
 ## Get Blendercam source code
 * The first step is to get the source code from the github repository.
