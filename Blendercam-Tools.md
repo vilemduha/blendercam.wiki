@@ -7,6 +7,7 @@ Blendercam has a number of curve operators that will modify selected curves to m
 * [Add Overcuts](#add-overcuts)
 * [Silhouette Offset](#silhouette-offset)
 * [C-Remove Doubles](#c-remove-doubles)
+* [Get pocket surfaces](#get-pocket-surfaces)
 
 ## View Tool Shelf
 If the Tool Shelf is not visible on the left of the 3D view then use the short cut **T** or use the mouse to left button select the small **+** near the top left border of the 3D view.
@@ -54,3 +55,8 @@ Operator Options:
 ## C-Remove Doubles
 Curve remove doubles - warning, removes beziers!
 This operator will convert the curve to a mesh, perform remove doubles on the mesh, and then convert it back to a curve.  This can be used to fix curves that are imported into Blender from other applications i.e. stl, dxf, that may have overlapping control points in the curve which can be a problem when calculating an operation.
+
+##Get pocket surfaces
+This operator will detect pockets in a mesh and extract them as curves.  The curves can then be used for pocket operations.
+
+  The way the detection works is each face in the mesh is checked to see if it is horizontal and facing up by checking the face normal.  There is an operator option called **horizontal threshold** that is used to determine if the face is horizontal.  A value closer to 1.0 means that the face normal must be almost vertical ie the face must be almost perfectly flat. A value closer to 0.0 means that the face does not have to be perfectly horizontal ie part of a curved surface.
