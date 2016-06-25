@@ -58,7 +58,7 @@ Operator Options:
   * *T-Bone* - place overcuts so that a T shape is formed in a slot
   * *Dog-Bone/Corner Point* - place overcuts so that a dog bone shape is formed in a slot
   * *Opposite Edge* - when placing an overcut switch to the opposite edge from the last inside corner
-* **Max inside angle** - if the angle of the corner is less than max inside anle then the corner is considered an inside corner and an overcut will be placed. 
+* **Max inside angle** - if the angle of the corner is less than max inside angle then the corner is considered an inside corner and an overcut will be placed. 
 * **Include outer curve** - If there are curves within curves then include the most outer curve
 * **Invert** - make inside cut an outside cut or vice versa 
 * **other edge** - move the overcut to the other edge
