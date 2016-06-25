@@ -66,9 +66,11 @@ Operator Options:
 Examples:
 
   **T-Bone**:
+  
 ![T-Bone](images/overcut_tbone.png)
 
   **T-Bone other edge**:
+  
 ![T-Bone](images/overcut_tbone_oe.png)
 
 ## Silhouette Offset
