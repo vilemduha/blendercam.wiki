@@ -69,9 +69,15 @@ Examples:
   
 ![T-Bone](images/overcut_tbone.png)
 
+
   **T-Bone other edge**:
   
 ![T-Bone](images/overcut_tbone_oe.png)
+
+
+  **T-Bone other edge invert**:
+  
+![T-Bone](images/overcut_tbone_oe_inv.png)
 
 ## Silhouette Offset
 ![Silhouette Offset](https://cloud.githubusercontent.com/assets/648108/12375482/ddd63e2e-bc9a-11e5-9409-9f9cddfe12a6.png)
