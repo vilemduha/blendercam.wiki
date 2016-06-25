@@ -78,6 +78,7 @@ This operator will convert the curve to a mesh, perform remove doubles on the me
 
 ## Get pocket surfaces
 ![Get Pocket Surfaces](images/getpocketsurface.png)
+
 This operator will detect pockets in a mesh and extract them as curves.  The curves can then be used for pocket operations.
 
 Operator Options:
