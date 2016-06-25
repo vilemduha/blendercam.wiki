@@ -63,6 +63,11 @@ Operator Options:
 * **Invert** - make inside cut an outside cut or vice versa 
 * **other edge** - move the overcut to the other edge
 
+Examples:
+
+  **T-Bone**:
+![T-Bone](images/overcut_tbone.png)
+
 ## Silhouette Offset
 ![Silhouette Offset](https://cloud.githubusercontent.com/assets/648108/12375482/ddd63e2e-bc9a-11e5-9409-9f9cddfe12a6.png)
 
