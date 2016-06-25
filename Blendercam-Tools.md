@@ -61,7 +61,7 @@ This operator will convert the curve to a mesh, perform remove doubles on the me
 This operator will detect pockets in a mesh and extract them as curves.  The curves can then be used for pocket operations.
 
 Operator Options:
-  * **horizontal threshold** - if 1.0 then perfectly flat survace, if < 1.0 then allow surfaces not perfectly flat.
+  * **horizontal threshold** - if 1.0 then perfectly flat surface, if < 1.0 then allow surfaces not perfectly flat.
   * **z limit** - flat surfaces that are below the z limit are considered a pocket.
 
 The way the detection works is each face in the mesh is checked to see if it is horizontal and facing up by checking the face normal.  There is an operator option called **horizontal threshold** that is used to determine if the face is horizontal.  A value closer to 1.0 means that the face normal must be almost vertical ie the face must be almost perfectly flat. A value closer to 0.0 means that the face does not have to be perfectly horizontal ie part of a curved surface.
