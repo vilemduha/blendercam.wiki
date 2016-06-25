@@ -79,7 +79,7 @@ This operator will convert the curve to a mesh, perform remove doubles on the me
 ## Get pocket surfaces
 ![Get Pocket Surfaces](images/getpocketsurface.png)
 
-This operator will detect pockets in a mesh and extract them as curves.  The curves can then be used for pocket operations.
+This operator will detect pockets in a mesh and extract them as curves.  The curves can then be used for pocket operations.  Curves that are at the same z level will be in the same object.  All generated curve objects will be placed into the same group.
 
 Operator Options:
   * **horizontal threshold** - if 1.0 then perfectly flat surface, if < 1.0 then allow surfaces not perfectly flat.
