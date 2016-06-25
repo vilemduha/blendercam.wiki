@@ -53,15 +53,15 @@ An enhanced version of [Add Overcuts](#add-overcuts)
 Add overcuts for slots/inserts/tabs and creates a new curve. Works on text and curve objects.  Three types of overcuts can be used: T-bone, Dog-bone, and opposite edge.
 
 Operator Options:
-* **Tool Diameter** -
+* **Tool Diameter** - Diameter of the tool bit
 * **Style**:
-  * T-Bone -
-  * Dog-Bone/Corner Point -
-  * Opposite Edge -
-* Max inside angle -
-* Include outer curve -
-* Invert - 
-* other edge -
+  * *T-Bone* - place overcuts so that a T shape is formed in a slot
+  * *Dog-Bone/Corner Point* - place overcuts so that a dog bone shape is formed in a slot
+  * *Opposite Edge* - when placing an overcut switch to the opposite edge from the last inside corner
+* **Max inside angle** - if the angle of the corner is less than max inside anle then the corner is considered an inside corner and an overcut will be placed. 
+* **Include outer curve** - If there are curves within curves then include the most outer curve
+* **Invert** - make inside cut an outside cut or vice versa 
+* **other edge** - move the overcut to the other edge
 
 ## Silhouette Offset
 ![Silhouette Offset](https://cloud.githubusercontent.com/assets/648108/12375482/ddd63e2e-bc9a-11e5-9409-9f9cddfe12a6.png)
