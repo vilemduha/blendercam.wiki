@@ -5,6 +5,7 @@ Blendercam has a number of curve operators that will modify selected curves to m
 * [Curve Boolean](#curve-boolean)
 * [Intarsion](#intarsion)
 * [Add Overcuts](#add-overcuts)
+* [Add OvercutsB](#add-overcutsb)
 * [Silhouette Offset](#silhouette-offset)
 * [C-Remove Doubles](#c-remove-doubles)
 * [Get pocket surfaces](#get-pocket-surfaces)
