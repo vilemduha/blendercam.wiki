@@ -55,9 +55,9 @@ Add overcuts for slots/inserts/tabs and creates a new curve. Works on text and c
 Operator Options:
 * **Tool Diameter** -
 * **Style**:
- * T-Bone -
- * Dog-Bone/Corner Point -
- * Opposite Edge -
+  * T-Bone -
+  * Dog-Bone/Corner Point -
+  * Opposite Edge -
 * Max inside angle -
 * Include outer curve -
 * Invert - 
