@@ -56,7 +56,7 @@ To put blender into CAM mode do the following:
  ![engine select](https://cloud.githubusercontent.com/assets/648108/12068843/657a5bd6-afed-11e5-9222-f6064fa241d6.png)
 
 2. select the **Properties** editor
- 3. select the **Render** data in order to see the CAM panels
+3. select the **Render** data in order to see the CAM panels
 
 ## Updating Blendercam
 Every once in a while, maybe even daily, you will want to update your copy of Blendercam to match what is on Github.
