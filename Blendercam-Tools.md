@@ -18,8 +18,8 @@ If the Tool Shelf is not visible on the left of the 3D view then use the short c
 ## View Blendercam Tools
 ![tools](https://cloud.githubusercontent.com/assets/648108/12363662/68444b74-bba0-11e5-8ec9-2aaddbca3ed3.png)
 
-* **1** - The 3D view editor must be in object mode.  Select the **Blender CAM** tab to view the **Curve CAM Tools** panel.
-* **2** - Select the expansion arrow to see the tool buttons available.
+1. The 3D view editor must be in object mode.  Select the **Blender CAM** tab to view the **Curve CAM Tools** panel.
+2. Select the expansion arrow to see the tool buttons available.
 
 ## Curve Boolean
 ![Boolean](https://cloud.githubusercontent.com/assets/648108/12375526/ef6a969c-bc9c-11e5-8156-0f5364d8c87f.png)![Boolean difference](https://cloud.githubusercontent.com/assets/648108/12375547/bbb5ee86-bc9d-11e5-90ba-b0b40045cc6c.png)![Boolean Intersect](https://cloud.githubusercontent.com/assets/648108/12375548/be252718-bc9d-11e5-85ea-da4878ff0ef1.png)
@@ -39,20 +39,20 @@ Makes a new curve that is cuttable from both the inside and outside.  This is us
 
 Adds overcuts for slots/inserts and creates a new curve.  Works on text and curve objects.
 
-Operator Options:
+#### Operator Options:
   * **diameter** - tool diameter to use for the overcut
   * **threshold** - the minimum angle that an overcut is applied. 
   * **Outer polygons** -
   * **Invert** - 
 
 ## Add OvercutsB
-![Add OvercutsB](images/overcut_db.png)
+![[images/overcut_db.png|Add OvercutsB]]
 
 An enhanced version of [Add Overcuts](#add-overcuts)
 
 Add overcuts for slots/inserts/tabs and creates a new curve. Works on text and curve objects.  Three types of overcuts can be used: T-bone, Dog-bone, and opposite edge.
 
-Operator Options:
+#### Operator Options:
 * **Tool Diameter** - Diameter of the tool bit
 * **Style**:
   * *T-Bone* - place overcuts so that a T shape is formed in a slot
@@ -63,25 +63,19 @@ Operator Options:
 * **Invert** - make inside cut an outside cut or vice versa 
 * **other edge** - move the overcut to the other edge
 
-Examples:
+#### Examples:
 
-  **T-Bone**:
-  
-![T-Bone](images/overcut_tbone.png)
+##### T-Bone
+![[images/overcut_tbone.png|T-Bone]]
 
+##### T-Bone other edge
+![[images/overcut_tbone_oe.png|T-Bone]]
 
-  **T-Bone other edge**:
-  
-![T-Bone](images/overcut_tbone_oe.png)
+##### T-Bone other edge invert
+![[images/overcut_tbone_oe_inv.png|T-Bone]]
 
-
-  **T-Bone other edge invert**:
-  
-![T-Bone](images/overcut_tbone_oe_inv.png)
-
-  **T-Bone other edge**:
-  
-![T-Bone](images/overcut_tbone_oe_2.png)
+##### T-Bone other edge
+![[images/overcut_tbone_oe_2.png|T-Bone]]
 
 ## Silhouette Offset
 ![Silhouette Offset](https://cloud.githubusercontent.com/assets/648108/12375482/ddd63e2e-bc9a-11e5-9409-9f9cddfe12a6.png)
@@ -97,11 +91,11 @@ Curve remove doubles - warning, removes beziers! Does not create a new curve but
 This operator will convert the curve to a mesh, perform remove doubles on the mesh, and then convert it back to a curve.  This can be used to fix curves that are imported into Blender from other applications i.e. stl, dxf, that may have overlapping control points in the curve which can be a problem when calculating an operation.
 
 ## Get pocket surfaces
-![Get Pocket Surfaces](images/getpocketsurface.png)
+![[images/getpocketsurface.png|Get Pocket Surfaces]]
 
 This operator will detect pockets in a mesh and extract them as curves.  The curves can then be used for pocket operations.  Curves that are at the same z level will be in the same object.  All generated curve objects will be placed into the same group.
 
-Operator Options:
+#### Operator Options:
   * **horizontal threshold** - if 1.0 then perfectly flat surface, if < 1.0 then allow surfaces not perfectly flat.
   * **z limit** - flat surfaces that are below the z limit are considered a pocket.
 
