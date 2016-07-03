@@ -58,6 +58,9 @@ To put blender into CAM mode do the following:
 2. select the **Properties** editor
 3. select the **Render** data in order to see the CAM panels
 
+## (Optional) Install Opencamlib
+Follow the instructions here: [[Using BlenderCAM with OpenCAMLib]]
+
 ## Updating Blendercam
 Every once in a while, maybe even daily, you will want to update your copy of Blendercam to match what is on Github.
  1. at the command line, change to the directory of blendercam
