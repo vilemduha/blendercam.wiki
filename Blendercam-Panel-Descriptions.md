@@ -60,9 +60,22 @@ This panel will show any trouble found during the computation, estimated operati
 
 ## CAM operation setup Panel
 * ![Strategy](https://cloud.githubusercontent.com/assets/648108/12069413/f13c87e6-b003-11e5-83a5-689f63d06b59.png)**Strategy** sets one of the strategies.
-  * ![Parallel](https://cloud.githubusercontent.com/assets/648108/12060345/06788c24-af44-11e5-98e9-ad751931cff5.jpg) **Parallel** Parallel paths at any angle
-  * ![pocket](https://cloud.githubusercontent.com/assets/648108/12060355/1e75aad2-af44-11e5-92a3-08d7fbd1c3c2.jpg) **Pocket**
-  * ![profile cutout](https://cloud.githubusercontent.com/assets/648108/12060354/1c435732-af44-11e5-9d7e-8a58d837c882.jpg) **Profile(Cutout)** cutout a silhouette using optional offset.
+
+  * **Parallel** 
+
+      ![Parallel](https://cloud.githubusercontent.com/assets/648108/12060345/06788c24-af44-11e5-98e9-ad751931cff5.jpg)  
+
+      Parallel paths at any angle
+
+  * **Pocket**
+
+    ![pocket](https://cloud.githubusercontent.com/assets/648108/12060355/1e75aad2-af44-11e5-92a3-08d7fbd1c3c2.jpg) 
+
+  * **Profile(Cutout)**
+
+    ![profile cutout](https://cloud.githubusercontent.com/assets/648108/12060354/1c435732-af44-11e5-9d7e-8a58d837c882.jpg) 
+
+    cutout a silhouette using optional offset.
   * ![drill](https://cloud.githubusercontent.com/assets/648108/12060356/2071cd3e-af44-11e5-8797-bf8b83d7b74c.jpg) **Drill** this detects circles or squares in any 2d curve and converts these into a drill operation.  Supports peck drilling if layers are enabled.
   * ![cross](https://cloud.githubusercontent.com/assets/648108/12060346/09352832-af44-11e5-883d-bc7b794624bf.jpg) **Cross**
   * ![block](https://cloud.githubusercontent.com/assets/648108/12060348/0cd83dbc-af44-11e5-8415-78e6e8a541df.jpg) **Block**
