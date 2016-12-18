@@ -71,18 +71,47 @@ This panel will show any trouble found during the computation, estimated operati
 
     ![pocket](https://cloud.githubusercontent.com/assets/648108/12060355/1e75aad2-af44-11e5-92a3-08d7fbd1c3c2.jpg) 
 
-  * **Profile(Cutout)**
+  * **Cutout**
 
     ![profile cutout](https://cloud.githubusercontent.com/assets/648108/12060354/1c435732-af44-11e5-9d7e-8a58d837c882.jpg) 
 
-    cutout a silhouette using optional offset.
-  * ![drill](https://cloud.githubusercontent.com/assets/648108/12060356/2071cd3e-af44-11e5-8797-bf8b83d7b74c.jpg) **Drill** this detects circles or squares in any 2d curve and converts these into a drill operation.  Supports peck drilling if layers are enabled.
-  * ![cross](https://cloud.githubusercontent.com/assets/648108/12060346/09352832-af44-11e5-883d-bc7b794624bf.jpg) **Cross**
-  * ![block](https://cloud.githubusercontent.com/assets/648108/12060348/0cd83dbc-af44-11e5-8415-78e6e8a541df.jpg) **Block**
-  * ![spiral](https://cloud.githubusercontent.com/assets/648108/12060350/10607d3c-af44-11e5-9286-9590aaac1916.jpg) **Spiral** best suited for coins or other circular objects
-  * ![circles](https://cloud.githubusercontent.com/assets/648108/12060350/10607d3c-af44-11e5-9286-9590aaac1916.jpg) **Circles** best suited for coins or other circular objects
-  * ![outline fill](https://cloud.githubusercontent.com/assets/648108/12060352/16c70fba-af44-11e5-862a-f16db406ffa6.jpg) **Outline Fill**
-  * ![carve](https://cloud.githubusercontent.com/assets/648108/12060353/19527cf6-af44-11e5-9de1-27cf1c98a90a.jpg) **Carve** projects any 2d curve on 3d surface
+    Cutout a silhouette using optional offset.
+
+  * **Drill**
+
+    ![drill](https://cloud.githubusercontent.com/assets/648108/12060356/2071cd3e-af44-11e5-8797-bf8b83d7b74c.jpg) 
+
+    This detects circles or squares in any 2d curve and converts these into a drill operation.  Supports peck drilling if layers are enabled.
+
+  * **Cross**
+
+    ![cross](https://cloud.githubusercontent.com/assets/648108/12060346/09352832-af44-11e5-883d-bc7b794624bf.jpg)
+
+  * **Block**
+
+    ![block](https://cloud.githubusercontent.com/assets/648108/12060348/0cd83dbc-af44-11e5-8415-78e6e8a541df.jpg)
+
+  * **Spiral**
+
+    ![spiral](https://cloud.githubusercontent.com/assets/648108/12060350/10607d3c-af44-11e5-9286-9590aaac1916.jpg) 
+
+    Best suited for coins or other circular objects
+
+  * **Circles**
+
+    ![circles](https://cloud.githubusercontent.com/assets/648108/12060350/10607d3c-af44-11e5-9286-9590aaac1916.jpg) 
+
+    Best suited for coins or other circular objects
+
+  * **Outline Fill**
+
+    ![outline fill](https://cloud.githubusercontent.com/assets/648108/12060352/16c70fba-af44-11e5-862a-f16db406ffa6.jpg) 
+
+  * **Carve**
+
+    ![carve](https://cloud.githubusercontent.com/assets/648108/12060353/19527cf6-af44-11e5-9de1-27cf1c98a90a.jpg) 
+
+    Projects any 2d curve on 3d surface
 
 * **Experimental Strategies**
   * **Projected Curve**
