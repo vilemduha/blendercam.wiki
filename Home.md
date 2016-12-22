@@ -34,3 +34,8 @@ There is a google group forum [here](https://groups.google.com/forum/embed/?plac
 ## Not yet supported:
 * motion direction - classic, conventional, meander, are only partially supported
 * 4 and 5 axis milling
+
+## Installation:
+
+* [[Using-Blendercam-from-github]]
+* [[Using-BlenderCAM-with-OpenCAMLib]]
