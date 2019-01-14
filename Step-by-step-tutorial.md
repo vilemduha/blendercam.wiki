@@ -1,4 +1,4 @@
-This is a step-by-step tutorial on generating a toolpath with Blender CAM. For detailed description of 
+This is a step-by-step tutorial on generating a toolpath with Blender CAM. For detailed description of panel options go [here][Blendercam-Panel-Descriptions].
 
 ![Renderer selection](images/tutorial_enable_Blender_CAM.png):
 
