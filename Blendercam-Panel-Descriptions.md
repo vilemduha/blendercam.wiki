@@ -147,6 +147,7 @@ This panel is crucial for performance of blenderCAM.
 * **Sampling raster detail** - this parameter is crucial for memory use and mainly speed of blender CAM. In non-exact mode, blenderCAM uses an image to compute the cutter offset positions. If the raster detail is 0.1mm, then a 10x10 cm object will use a 1000x1000 image. If the object size would be 1m, the image would be 10000 x 10000 pixels, which will probably fill the memory of your computer. Check your object size before computing operations.
 * **Simulation sampling raster detail** - same as sampling raster detail, but only for simulation
 * **Detail of circles used for curve offsets** - exactly what it says
+* **Use OpenCAMLib** - use external library for calculating toolpaths, improving toolpath quality (especially with waterlines) and calculation time. Has to be used with exact mode. [[Using-BlenderCAM-with-OpenCAMLib]]
 
 
 ## CAM operation area panel
