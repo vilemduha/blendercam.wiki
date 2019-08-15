@@ -16,7 +16,10 @@ If you are using Arch Linux, you can just install `blendercam-git` from the AUR 
 Blendercam requires Shapely (version >= 1.5) and Numpy (for python3!).  
 On Debian/Ubuntu, these can be installed with `apt install python3-shapely python3-numpy`
 
-**Note:** if you are using a Blender with a bundled Python then shapely and numpy must be installed in the `site-packages` directory of the bundled python.
+**Note:** if you are using a Blender with a bundled Python then shapely and numpy must be installed in the `site-packages` directory of the bundled python. For Blender 2.8 only Shapely is needed. To install it, open terminal, get to Blender directory and use PIP:
+  cd 2.80/python/bin/
+  ./python3.7m -m ensurepip
+  ./python3.7m -m pip install shapely
 
 ## Get Blendercam source code
 The first step is to get the source code from the github repository.
