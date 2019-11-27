@@ -37,5 +37,5 @@ There is a google group forum [here](https://groups.google.com/forum/embed/?plac
 
 ## Installation:
 
-* [[Using-Blendercam-from-github]]
-* [[Using-BlenderCAM-with-OpenCAMLib]]
+* [[Using Blendercam from github]]
+* [[Using BlenderCAM with OpenCAMLib]]
