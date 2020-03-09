@@ -22,7 +22,7 @@ Building from source on Debian GNU/Linux (probably also Ubuntu):
     ```
     mkdir opencamlib/build
     cd opencamlib/build
-    cmake ..
+    cmake -DBUILD_PY_LIB=ON -DBUILD_CXX_LIB=OFF -DUSE_PY_3=ON ..
     make
     ```
 
