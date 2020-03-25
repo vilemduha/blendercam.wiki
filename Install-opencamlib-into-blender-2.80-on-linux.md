@@ -38,9 +38,11 @@ now we need to copy some files to the blender python interpreter
 
 ```
 $ cd ~/Apps/opencamlib/build
-$ cp STLTools.py ~/Apps/blender-2.82a-linux64/2.82/python/lib/python3.7/site-packages
-$ cp procmemory.py ~/Apps/blender-2.82a-linux64/2.82/python/lib/python3.7/site-packages
-$ cp camvtk.py ~/Apps/blender-2.82a-linux64/2.82/python/lib/python3.7/site-packages
-$ cp pyocl.py ~/Apps/blender-2.82a-linux64/2.82/python/lib/python3.7/site-packages
+$ cp src/ocl.so ~/Apps/blender-2.82a-linux64/2.82/python/lib/python3.7/site-packages
+$ cd ..
+$ cp src/lib/STLTools.py ~/Apps/blender-2.82a-linux64/2.82/python/lib/python3.7/site-packages
+$ cp src/lib/procmemory.py ~/Apps/blender-2.82a-linux64/2.82/python/lib/python3.7/site-packages
+$ cp src/lib/camvtk.py ~/Apps/blender-2.82a-linux64/2.82/python/lib/python3.7/site-packages
+$ cp src/lib/pyocl.py ~/Apps/blender-2.82a-linux64/2.82/python/lib/python3.7/site-packages
 ```
 
