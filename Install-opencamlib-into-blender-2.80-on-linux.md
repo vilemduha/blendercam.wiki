@@ -15,8 +15,8 @@ $ ./pip install shapely
 $ ./pip install vtk
 ```
 
-
-
+now
+https://github.com/vilemduha/blendercam/wiki/Using-Blendercam-from-github
 
 ## Obtaining OpenCamLib
 get the latset aewallin opencamlib sources
