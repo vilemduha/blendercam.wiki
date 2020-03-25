@@ -1,7 +1,7 @@
 # Installation
 
 ## Obtaining Blender
-from a command line as user to download and extrat blender
+from a command line as user to download and extract blender
 
 ```
 $ cd ~/
