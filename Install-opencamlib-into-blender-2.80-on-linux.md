@@ -9,7 +9,14 @@ $ mkdir Apps
 $ cd Apps
 $ wget https://ftp.nluug.nl/pub/graphics/blender/release/Blender2.82/blender-2.82a-linux64.tar.xz
 $ tar xf blender-2.82a-linux64.tar.xz
+$ cd blender-2.82a-linux64/2.82/python/bin
+$ ./python3.7m -m ensurepip
+$ ./pip install shapely
+$ ./pip install vtk
 ```
+
+
+
 
 ## Obtaining OpenCamLib
 get the latset aewallin opencamlib sources
