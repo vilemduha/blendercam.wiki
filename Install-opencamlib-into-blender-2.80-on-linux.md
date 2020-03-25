@@ -16,7 +16,7 @@ $ ./pip3 install vtk
 ```
 
 ## Obtaining OpenCamLib
-get the latset aewallin opencamlib sources
+get the latest aewallin opencamlib sources
 
 ```
 $ cd ~/Apps
