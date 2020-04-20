@@ -46,3 +46,22 @@ $ cp src/lib/pyocl.py ~/Apps/blender-2.82a-linux64/2.82/python/lib/python3.7/sit
 
 now
 https://github.com/vilemduha/blendercam/wiki/Using-Blendercam-from-github
+
+## Tips
+### OpenSuSE 15.1
+I got an python error, because print was used without () in the cmake file. I changed in the file ~/Apps/opencamlib/src/pythonlib/pythonlib.cmake in line 51 and 57 the python print command:
+* old line 51 and 57
+
+```
+COMMAND ${PYTHON_EXECUTABLE} -c "from distutils.sysconfig import get_python_lib; print get_python_lib(0,0,\"/usr/local\")"
+..
+COMMAND ${PYTHON_EXECUTABLE} -c "from distutils.sysconfig import get_python_lib; print get_python_lib(plat_specific=1,standard_lib=0,prefix=\"/usr/local\")"
+```
+
+* new
+
+```
+COMMAND ${PYTHON_EXECUTABLE} -c "from distutils.sysconfig import get_python_lib; print( get_python_lib(0,0,\"/usr/local\"))"
+..
+COMMAND ${PYTHON_EXECUTABLE} -c "from distutils.sysconfig import get_python_lib; print( get_python_lib(plat_specific=1,standard_lib=0,prefix=\"/usr/local\"))"
+```
