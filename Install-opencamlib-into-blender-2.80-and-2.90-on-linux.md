@@ -48,6 +48,15 @@ the python 3 version may depend on your system
 
 now we need to link some files to the blender python3.7 interpreter
 
+
+Depending on your base system python files may be in other place
+
+```
+/usr/lib/python3/dist-packages/ocl.so
+```
+
+please change the following instrutions to macth
+
 ```
 $ ln -s /usr/lib/python3.8/site-packages/ocl.so ~/Apps/blender-2.90.1-linux64/2.90/python/lib/python3.7/site-packages/
 $ ln -s /usr/lib/python3.8/site-packages/STLTools.py ~/Apps/blender-2.90.1-linux64/2.90/python/lib/python3.7/site-packages/
