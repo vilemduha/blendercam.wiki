@@ -49,12 +49,11 @@ the python 3 version may depend on your system
 now we need to link some files to the blender python3.7 interpreter
 
 ```
-$ ln -s /usr/lib/python3.8/site-packages/ocl.so ~/Apps/blender-2.90.1-linux64/2.90/python/lib/python3.7/site-packages
-$ cd ..
-$ cp /usr/lib/python3.8/site-packages/STLTools.py ~/Apps/blender-2.90.1-linux64/2.90/python/lib/python3.7/site-packages
-$ cp /usr/lib/python3.8/site-packages/procmemory.py ~/Apps/blender-2.90.1-linux64/2.90/python/lib/python3.7/site-packages
-$ cp /usr/lib/python3.8/site-packages/camvtk.py ~/Apps/blender-2.90.1-linux64/2.90/python/lib/python3.7/site-packages
-$ cp /usr/lib/python3.8/site-packages/pyocl.py ~/Apps/blender-2.90.1-linux64/2.90/python/lib/python3.7/site-packages
+$ ln -s /usr/lib/python3.8/site-packages/ocl.so ~/Apps/blender-2.90.1-linux64/2.90/python/lib/python3.7/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/STLTools.py ~/Apps/blender-2.90.1-linux64/2.90/python/lib/python3.7/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/procmemory.py ~/Apps/blender-2.90.1-linux64/2.90/python/lib/python3.7/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/camvtk.py ~/Apps/blender-2.90.1-linux64/2.90/python/lib/python3.7/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/pyocl.py ~/Apps/blender-2.90.1-linux64/2.90/python/lib/python3.7/site-packages/
 ```
 
 
