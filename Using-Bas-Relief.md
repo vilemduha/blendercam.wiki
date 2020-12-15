@@ -27,7 +27,7 @@ this is basic scene making in blender. Adjust the camera angle and object angles
 
 7. Switch rendering to CAM. In bas relief >Image Source select Viewer Node.  Image Target > cube (name of target without extension)
 
-8. click on <Calculate relief> and let the magic happen.... nothing!
+8. click on [Calculate relief] and let the magic happen.... nothing!
 
 9. Switch back to cycles render, show a 3D Viewport, click on Add > Mesh > Plane.  
 
