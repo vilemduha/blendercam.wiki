@@ -58,11 +58,11 @@ Depending on your base system python files may be in other place
 please change the following instrutions to macth
 
 ```
-$ ln -s /usr/lib/python3.8/site-packages/ocl.so ~/Apps/blender-2.90.1-linux64/2.90/python/lib/python3.7/site-packages/
-$ ln -s /usr/lib/python3.8/site-packages/STLTools.py ~/Apps/blender-2.90.1-linux64/2.90/python/lib/python3.7/site-packages/
-$ ln -s /usr/lib/python3.8/site-packages/procmemory.py ~/Apps/blender-2.90.1-linux64/2.90/python/lib/python3.7/site-packages/
-$ ln -s /usr/lib/python3.8/site-packages/camvtk.py ~/Apps/blender-2.90.1-linux64/2.90/python/lib/python3.7/site-packages/
-$ ln -s /usr/lib/python3.8/site-packages/pyocl.py ~/Apps/blender-2.90.1-linux64/2.90/python/lib/python3.7/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/ocl.so ~/Apps/blender-2.91.0-linux64/2.91/python/lib/python3.7/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/STLTools.py ~/Apps/blender-2.91.0-linux64/2.91/python/lib/python3.7/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/procmemory.py ~/Apps/blender-2.91.0-linux64/2.91/python/lib/python3.7/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/camvtk.py ~/Apps/blender-2.91.0-linux64/2.91/python/lib/python3.7/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/pyocl.py ~/Apps/blender-2.91.0-linux64/2.91/python/lib/python3.7/site-packages/
 ```
 
 
