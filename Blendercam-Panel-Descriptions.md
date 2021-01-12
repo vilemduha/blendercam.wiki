@@ -44,7 +44,7 @@ To put blender into CAM mode do the following. The Blendercam add-on must be ena
 
   * **Object** - a Blender object.  This could be a mesh, or a curve.
 
-  * **Group** - Objects in a group.  Select all objects you want to use, and hit Ctrl+G to create a new group. Then type name of the group in the field(Group will be the name of the first group you create).
+  * **Group** - Objects in a group.  Select all objects you want to use, and hit Ctrl+G to create a new group. Then type name of the group in the field (Group will be the name of the first group you create).
 
   * **Image** - Open an image that will be used as a height/depth map.
 
@@ -127,7 +127,7 @@ Various strategies will combine these parameters:
   * **angle of paths** - this rotates the parallel and cross strategies by the specified amount. Note that e.g. rotating by 90 changes the basic axis from X to Y
   * **parallel step back** - this function is only for finishing pass, where you still have to cut some substantial amount of material, and want also to save the cutter. If you set up to climb movement, it goes with climb into material, then goes in the other direction one step back - this uses the back movement of the machine for finishing the surface. Note that this also means the cutting into material will happen with a rate which is 2x of distance between toolpaths If you don't know what this all means, don't use this function.
   * **Skin** - useful for roughing, leaves a layer on the surface for finishing
-  * **Inverse milling** - used if you want to mill a form directly from positive of the object. Does not work in exact mode. only works for 3 axis strategies.
+  * **Inverse milling** - used if you want to mill a form directly from positive of the object. Does not work in exact mode. Only works for 3 axis strategies.
   * **Direction** - for block and spiral strategy, decides if the path progresses from inside or from outside
   * **Carve depth** - decides how deep below the surface will go the carve operation
   * **Don't merge outlines when cutting** - for cutout strategy. Does not merge outlines - this results into cutting in the object area! It is usefully when milling PCBs, where you don't need exact shape but need to separate areas with engraving.
@@ -141,7 +141,7 @@ This panel is crucial for performance of blenderCAM.
 
 * **Reduce path points** - reduces number of commands in the operation, so the resulting gcode is shorter and can run smoother on the machine
   * **Reduction threshold in um** - points with smaller distance (in micrometers) to the path direction will be reduced
-* **Use exact mode** - exact mode is related to the strategies that are fully 3d - parallel, cross, block, spiral, circles, waterline, outlinefill, carve. It's a very important setting.
+* **Use exact mode** - exact mode is related to the strategies that are fully 3d - parallel, cross, block, spiral, circles, waterline, outline fill, carve. It's a very important setting.
   * **Non exact mode:** In non-exact mode, an image is used to estimate the cutter offsets, and the Sampling raster detail is used to estimate the resolution of the image. Non exact mode is good for high poly meshes, several millions of polygons shouldn't be problem for it, but the sampling raster detail setting is crucial then. Memory overflow can happen if you use e.g. default blender cube that you have by startup, since the cube is 2 meter in size in blender units. For artistic use with high poly meshes, non exact mode is good for most of the cases.
   * **Exact mode:** a real collision simulation is used, so the collisions are exact. But the speed goes down with increasing number of polygons. It is recommended in these situations: Your model is too big for the non exact mode, you need high precision, your model doesn't have too many faces.
 * **Sampling raster detail** - this parameter is crucial for memory use and mainly speed of blender CAM. In non-exact mode, blenderCAM uses an image to compute the cutter offset positions. If the raster detail is 0.1mm, then a 10x10 cm object will use a 1000x1000 image. If the object size would be 1m, the image would be 10000 x 10000 pixels, which will probably fill the memory of your computer. Check your object size before computing operations.
