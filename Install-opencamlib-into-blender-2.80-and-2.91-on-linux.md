@@ -9,8 +9,8 @@ $ cd ~/
 $ mkdir Apps
 $ cd Apps
 $ wget https://ftp.nluug.nl/pub/graphics/blender/release/Blender2.91/blender-2.91.2-linux64.tar.xz
-$ tar xf blender-2.91.0-linux64.tar.xz
-$ cd blender-2.91.0-linux64/2.91/python/bin
+$ tar xf blender-2.91.2-linux64.tar.xz
+$ cd blender-2.91.2-linux64/2.91/python/bin
 $ ./python3.7m -m ensurepip
 $ ./pip3 install shapely
 $ ./pip3 install vtk
@@ -58,11 +58,11 @@ Depending on your base system python files may be in other place
 please change the following instrutions to macth
 
 ```
-$ ln -s /usr/lib/python3.8/site-packages/ocl.so ~/Apps/blender-2.91.0-linux64/2.91/python/lib/python3.7/site-packages/
-$ ln -s /usr/lib/python3.8/site-packages/STLTools.py ~/Apps/blender-2.91.0-linux64/2.91/python/lib/python3.7/site-packages/
-$ ln -s /usr/lib/python3.8/site-packages/procmemory.py ~/Apps/blender-2.91.0-linux64/2.91/python/lib/python3.7/site-packages/
-$ ln -s /usr/lib/python3.8/site-packages/camvtk.py ~/Apps/blender-2.91.0-linux64/2.91/python/lib/python3.7/site-packages/
-$ ln -s /usr/lib/python3.8/site-packages/pyocl.py ~/Apps/blender-2.91.0-linux64/2.91/python/lib/python3.7/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/ocl.so ~/Apps/blender-2.91.2-linux64/2.91/python/lib/python3.7/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/STLTools.py ~/Apps/blender-2.91.2-linux64/2.91/python/lib/python3.7/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/procmemory.py ~/Apps/blender-2.91.2-linux64/2.91/python/lib/python3.7/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/camvtk.py ~/Apps/blender-2.91.2-linux64/2.91/python/lib/python3.7/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/pyocl.py ~/Apps/blender-2.91.2-linux64/2.91/python/lib/python3.7/site-packages/
 ```
 
 
