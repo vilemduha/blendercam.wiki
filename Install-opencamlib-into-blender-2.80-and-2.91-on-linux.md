@@ -8,7 +8,7 @@ from a command line as user to download and extract blender
 $ cd ~/
 $ mkdir Apps
 $ cd Apps
-$ wget https://ftp.nluug.nl/pub/graphics/blender/release/Blender2.91/blender-2.91.0-linux64.tar.xz
+$ wget https://ftp.nluug.nl/pub/graphics/blender/release/Blender2.91/blender-2.91.2-linux64.tar.xz
 $ tar xf blender-2.91.0-linux64.tar.xz
 $ cd blender-2.91.0-linux64/2.91/python/bin
 $ ./python3.7m -m ensurepip
