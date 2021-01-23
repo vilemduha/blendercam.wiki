@@ -86,7 +86,7 @@ or
 
 
 ```
-$ ln -s /home/blendercam/projects/opencamlib/src/lib/ocl.so ~/Apps/blender-2.91.2-linux64/2.91/python/lib/python3.7/site-packages/
+$ ln -s /home/blendercam/projects/opencamlib/build/src/ocl.so ~/Apps/blender-2.91.2-linux64/2.91/python/lib/python3.7/site-packages/
 $ ln -s /home/blendercam/projects/opencamlib/src/lib/STLTools.py ~/Apps/blender-2.91.2-linux64/2.91/python/lib/python3.7/site-packages/
 $ ln -s /home/blendercam/projects/opencamlib/src/lib/procmemory.py ~/Apps/blender-2.91.2-linux64/2.91/python/lib/python3.7/site-packages/
 $ ln -s /home/blendercam/projects/opencamlib/src/lib/camvtk.py ~/Apps/blender-2.91.2-linux64/2.91/python/lib/python3.7/site-packages/
