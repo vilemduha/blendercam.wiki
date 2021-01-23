@@ -27,9 +27,13 @@ $ mkdir build
 $ cd build
 $ cmake -DBUILD_PY_LIB=ON -DBUILD_CXX_LIB=OFF -DUSE_PY_3=ON ..
 $ make
+```
+this is optional
+```
 $ sudo make install
 ```
-at this point opencamlib is compiled and installed on system and terminal may show this messages
+at this point opencamlib is compiled 
+if you ran ```make install```the terminal may show messages similar to this
 
 ```
 [0/1] Install the project...
@@ -41,6 +45,7 @@ at this point opencamlib is compiled and installed on system and terminal may sh
 -- Up-to-date: /usr/lib/python3.8/site-packages/camvtk.py
 -- Up-to-date: /usr/lib/python3.8/site-packages/pyocl.py
 ```
+
 the python 3 version may depend on your system
 
 
@@ -51,8 +56,21 @@ now we need to link some files to the blender python3.7 interpreter
 
 Depending on your base system python files may be in other place
 
+
+from system if ran ```make install``` files should be here
+
 ```
 /usr/lib/python3/dist-packages/ocl.so
+```
+
+or from opencamlib src dir
+
+```
+opencamlib/build/src/ocl.so
+opencamlib/src/lib/STLTools.py
+opencamlib/src/lib/procmemory.py
+opencamlib/src/lib/camvtk.py
+opencamlib/src/lib/pyocl.py
 ```
 
 please change the following instrutions to macth
@@ -64,8 +82,16 @@ $ ln -s /usr/lib/python3.8/site-packages/procmemory.py ~/Apps/blender-2.91.2-lin
 $ ln -s /usr/lib/python3.8/site-packages/camvtk.py ~/Apps/blender-2.91.2-linux64/2.91/python/lib/python3.7/site-packages/
 $ ln -s /usr/lib/python3.8/site-packages/pyocl.py ~/Apps/blender-2.91.2-linux64/2.91/python/lib/python3.7/site-packages/
 ```
+or
 
 
+```
+$ ln -s /home/blendercam/projects/opencamlib/src/lib/ocl.so ~/Apps/blender-2.91.2-linux64/2.91/python/lib/python3.7/site-packages/
+$ ln -s /home/blendercam/projects/opencamlib/src/lib/STLTools.py ~/Apps/blender-2.91.2-linux64/2.91/python/lib/python3.7/site-packages/
+$ ln -s /home/blendercam/projects/opencamlib/src/lib/procmemory.py ~/Apps/blender-2.91.2-linux64/2.91/python/lib/python3.7/site-packages/
+$ ln -s /home/blendercam/projects/opencamlib/src/lib/camvtk.py ~/Apps/blender-2.91.2-linux64/2.91/python/lib/python3.7/site-packages/
+$ ln -s /home/blendercam/projects/opencamlib/src/lib/pyocl.py ~/Apps/blender-2.91.2-linux64/2.91/python/lib/python3.7/site-packages/
+```
 ## next steps can be found in this link
 https://github.com/vilemduha/blendercam/wiki/Using-Blendercam-from-github
 
