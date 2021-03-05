@@ -18,7 +18,9 @@ $ ./pip3 install vtk
 
 ## Obtaining OpenCamLib
 
-installing opencamlib dependencies
+installing python and libboost-python headers
+
+ 
 ```
 $ sudo apt install python3-dev libboost-python-dev
 ```
