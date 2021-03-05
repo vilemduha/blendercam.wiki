@@ -17,6 +17,12 @@ $ ./pip3 install vtk
 ```
 
 ## Obtaining OpenCamLib
+
+installing opencamlib dependencies
+```
+$ sudo apt install python3-dev libboost-python-dev
+```
+
 get the latest aewallin opencamlib sources
 
 ```
