@@ -14,6 +14,7 @@ $ cd blender-2.92.0-linux64/2.92/python/bin
 $ ./python3.7m -m ensurepip
 $ ./pip3 install shapely
 $ ./pip3 install vtk
+$ ./pip3 install Equation
 ```
 
 ## Obtaining OpenCamLib
