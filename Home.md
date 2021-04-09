@@ -29,7 +29,7 @@ There is a google group forum [here](https://groups.google.com/forum/embed/?plac
 * Chain export and simulation
 
 ## Export gcode to:
-* verious machines, uses nc BSD library from HeeksCNC
+* various machines, uses nc BSD library from HeeksCNC
 
 ## Not yet supported:
 * motion direction - classic, conventional, meander, are only partially supported
