@@ -1,17 +1,17 @@
 # Installation
 
 ## Obtaining Blender
-Download portable version for linux64 2.83 or 2.92
+Download portable version for linux64 2.83 or 2.93
 from a command line as user to download and extract blender
 
 ```
 $ cd ~/
 $ mkdir Apps
 $ cd Apps
-$ wget https://ftp.nluug.nl/pub/graphics/blender/release/Blender2.92/blender-2.92.0-linux64.tar.xz
-$ tar xf blender-2.92.0-linux64.tar.xz
-$ cd blender-2.92.0-linux64/2.92/python/bin
-$ ./python3.7m -m ensurepip
+$ wget https://ftp.nluug.nl/pub/graphics/blender/release/Blender2.93/blender-2.93.0-linux64.tar.xz
+$ tar xf blender-2.93.0-linux64.tar.xz
+$ cd blender-2.93.0-linux64/2.93/python/bin
+$ ./python3.9 -m ensurepip
 $ ./pip3 install shapely
 $ ./pip3 install Equation
 ```
@@ -59,7 +59,7 @@ the python 3 version may depend on your system
 
 ## Installing OpenCamLib in Blender
 
-now we need to link some files to the blender python3.7 interpreter
+now we need to link some files to the blender python3.9 interpreter
 
 
 Depending on your base system python files may be in other place
@@ -84,21 +84,21 @@ opencamlib/src/lib/pyocl.py
 please change the following instrutions to macth
 
 ```
-$ ln -s /usr/lib/python3.8/site-packages/ocl.so ~/Apps/blender-2.92.0-linux64/2.92/python/lib/python3.7/site-packages/
-$ ln -s /usr/lib/python3.8/site-packages/STLTools.py ~/Apps/blender-2.92.0-linux64/2.92/python/lib/python3.7/site-packages/
-$ ln -s /usr/lib/python3.8/site-packages/procmemory.py ~/Apps/blender-2.92.0-linux64/2.92/python/lib/python3.7/site-packages/
-$ ln -s /usr/lib/python3.8/site-packages/camvtk.py ~/Apps/blender-2.92.0-linux64/2.92/python/lib/python3.7/site-packages/
-$ ln -s /usr/lib/python3.8/site-packages/pyocl.py ~/Apps/blender-2.92.0-linux64/2.92/python/lib/python3.7/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/ocl.so ~/Apps/blender-2.93.0-linux64/2.93/python/lib/python3.9/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/STLTools.py ~/Apps/blender-2.93.0-linux64/2.93/python/lib/python3.9/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/procmemory.py ~/Apps/blender-2.93.0-linux64/2.93/python/lib/python3.9/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/camvtk.py ~/Apps/blender-2.93.0-linux64/2.93/python/lib/python3.9/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/pyocl.py ~/Apps/blender-2.93.0-linux64/2.93/python/lib/python3.9/site-packages/
 ```
 or
 
 
 ```
-$ ln -s /home/blendercam/projects/opencamlib/build/src/ocl.so ~/Apps/blender-2.92.0-linux64/2.92/python/lib/python3.7/site-packages/
-$ ln -s /home/blendercam/projects/opencamlib/src/lib/STLTools.py ~/Apps/blender-2.92.0-linux64/2.92/python/lib/python3.7/site-packages/
-$ ln -s /home/blendercam/projects/opencamlib/src/lib/procmemory.py ~/Apps/blender-2.92.0-linux64/2.92/python/lib/python3.7/site-packages/
-$ ln -s /home/blendercam/projects/opencamlib/src/lib/camvtk.py ~/Apps/blender-2.92.0-linux64/2.92/python/lib/python3.7/site-packages/
-$ ln -s /home/blendercam/projects/opencamlib/src/lib/pyocl.py ~/Apps/blender-2.92.0-linux64/2.92/python/lib/python3.7/site-packages/
+$ ln -s /home/blendercam/projects/opencamlib/build/src/ocl.so ~/Apps/blender-2.93.0-linux64/2.93/python/lib/python3.9/site-packages/
+$ ln -s /home/blendercam/projects/opencamlib/src/lib/STLTools.py ~/Apps/blender-2.93.0-linux64/2.93/python/lib/python3.9/site-packages/
+$ ln -s /home/blendercam/projects/opencamlib/src/lib/procmemory.py ~/Apps/blender-2.93.0-linux64/2.93/python/lib/python3.9/site-packages/
+$ ln -s /home/blendercam/projects/opencamlib/src/lib/camvtk.py ~/Apps/blender-2.93.0-linux64/2.93/python/lib/python3.9/site-packages/
+$ ln -s /home/blendercam/projects/opencamlib/src/lib/pyocl.py ~/Apps/blender-2.93.0-linux64/2.93/python/lib/python3.9/site-packages/
 ```
 ## next steps can be found in this link
 https://github.com/vilemduha/blendercam/wiki/Using-Blendercam-from-github
