@@ -84,21 +84,21 @@ opencamlib/src/lib/pyocl.py
 please change the following instrutions to macth
 
 ```
-$ ln -s /usr/lib/python3.8/site-packages/ocl.so ~/Apps/blender-2.93.1-linux64/2.93/python/lib/python3.9/site-packages/
-$ ln -s /usr/lib/python3.8/site-packages/STLTools.py ~/Apps/blender-2.93.1-linux64/2.93/python/lib/python3.9/site-packages/
-$ ln -s /usr/lib/python3.8/site-packages/procmemory.py ~/Apps/blender-2.93.1-linux64/2.93/python/lib/python3.9/site-packages/
-$ ln -s /usr/lib/python3.8/site-packages/camvtk.py ~/Apps/blender-2.93.1-linux64/2.93/python/lib/python3.9/site-packages/
-$ ln -s /usr/lib/python3.8/site-packages/pyocl.py ~/Apps/blender-2.93.1-linux64/2.93/python/lib/python3.9/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/ocl.so ~/Apps/blender-2.93.1-linux-x64/2.93/python/lib/python3.9/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/STLTools.py ~/Apps/blender-2.93.1-linux-x64/2.93/python/lib/python3.9/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/procmemory.py ~/Apps/blender-2.93.1-linux-x64/2.93/python/lib/python3.9/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/camvtk.py ~/Apps/blender-2.93.1-linux-x64/2.93/python/lib/python3.9/site-packages/
+$ ln -s /usr/lib/python3.8/site-packages/pyocl.py ~/Apps/blender-2.93.1-linux-x64/2.93/python/lib/python3.9/site-packages/
 ```
 or
 
 
 ```
-$ ln -s /home/blendercam/projects/opencamlib/build/src/ocl.so ~/Apps/blender-2.93.1-linux64/2.93/python/lib/python3.9/site-packages/
-$ ln -s /home/blendercam/projects/opencamlib/src/lib/STLTools.py ~/Apps/blender-2.93.1-linux64/2.93/python/lib/python3.9/site-packages/
-$ ln -s /home/blendercam/projects/opencamlib/src/lib/procmemory.py ~/Apps/blender-2.93.1-linux64/2.93/python/lib/python3.9/site-packages/
-$ ln -s /home/blendercam/projects/opencamlib/src/lib/camvtk.py ~/Apps/blender-2.93.1-linux64/2.93/python/lib/python3.9/site-packages/
-$ ln -s /home/blendercam/projects/opencamlib/src/lib/pyocl.py ~/Apps/blender-2.93.1-linux64/2.93/python/lib/python3.9/site-packages/
+$ ln -s /home/blendercam/projects/opencamlib/build/src/ocl.so ~/Apps/blender-2.93.1-linux-x64/2.93/python/lib/python3.9/site-packages/
+$ ln -s /home/blendercam/projects/opencamlib/src/lib/STLTools.py ~/Apps/blender-2.93.1-linux-x64/2.93/python/lib/python3.9/site-packages/
+$ ln -s /home/blendercam/projects/opencamlib/src/lib/procmemory.py ~/Apps/blender-2.93.1-linux-x64/2.93/python/lib/python3.9/site-packages/
+$ ln -s /home/blendercam/projects/opencamlib/src/lib/camvtk.py ~/Apps/blender-2.93.1-linux-x64/2.93/python/lib/python3.9/site-packages/
+$ ln -s /home/blendercam/projects/opencamlib/src/lib/pyocl.py ~/Apps/blender-2.93.1-linux-x64/2.93/python/lib/python3.9/site-packages/
 ```
 ## next steps can be found in this link
 https://github.com/vilemduha/blendercam/wiki/Using-Blendercam-from-github
