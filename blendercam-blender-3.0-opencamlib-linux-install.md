@@ -85,11 +85,11 @@ opencamlib/src/lib/pyocl.py
 please change the following instructions to match your path
 
 ```
-$ ln -s /usr/lib/python3/dist-packages/ocl.so ~/Apps/blender-3.0-linux-x64/3.0/python/lib/python3.9/site-packages/
-$ ln -s /usr/lib/python3/dist-packages/STLTools.py ~/Apps/blender-3.0-linux-x64/3.0/python/lib/python3.9/site-packages/
-$ ln -s /usr/lib/python3/dist-packages/procmemory.py ~/Apps/blender-3.0-linux-x64/3.0/python/lib/python3.9/site-packages/
-$ ln -s /usr/lib/python3/dist-packages/camvtk.py ~/Apps/blender-3.0-linux-x64/3.0/python/lib/python3.9/site-packages/
-$ ln -s /usr/lib/python3/dist-packages/pyocl.py ~/Apps/blender-3.0-linux-x64/3.0/python/lib/python3.9/site-packages/
+$ ln -s /usr/lib/python3/dist-packages/ocl.so ~/Apps/blender-3.0.0-linux-x64/3.0/python/lib/python3.9/site-packages/
+$ ln -s /usr/lib/python3/dist-packages/STLTools.py ~/Apps/blender-3.0.0-linux-x64/3.0/python/lib/python3.9/site-packages/
+$ ln -s /usr/lib/python3/dist-packages/procmemory.py ~/Apps/blender-3.0.0-linux-x64/3.0/python/lib/python3.9/site-packages/
+$ ln -s /usr/lib/python3/dist-packages/camvtk.py ~/Apps/blender-3.0.0-linux-x64/3.0/python/lib/python3.9/site-packages/
+$ ln -s /usr/lib/python3/dist-packages/pyocl.py ~/Apps/blender-3.0.0-linux-x64/3.0/python/lib/python3.9/site-packages/
 ```
 or
 
