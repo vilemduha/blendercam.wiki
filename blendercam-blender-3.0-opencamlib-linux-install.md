@@ -95,11 +95,11 @@ or
 
 
 ```
-$ ln -s /home/yourusername/Apps/opencamlib/build/src/ocl.so ~/Apps/blender-3.0-linux-x64/3.0/python/lib/python3.9/site-packages/
-$ ln -s /home/yourusername/Apps/opencamlib/src/lib/STLTools.py ~/Apps/blender-3.0-linux-x64/3.0/python/lib/python3.9/site-packages/
-$ ln -s /home/yourusername/Apps/opencamlib/src/lib/procmemory.py ~/Apps/blender-3.0-linux-x64/3.0/python/lib/python3.9/site-packages/
-$ ln -s /home/yourusername/Apps/opencamlib/src/lib/camvtk.py ~/Apps/blender-3.0-linux-x64/3.0/python/lib/python3.9/site-packages/
-$ ln -s /home/yourusername/Apps/opencamlib/src/lib/pyocl.py ~/Apps/blender-3.0-linux-x64/3.0/python/lib/python3.9/site-packages/
+$ ln -s /home/yourusername/Apps/opencamlib/build/src/ocl.so ~/Apps/blender-3.0.0-linux-x64/3.0/python/lib/python3.9/site-packages/
+$ ln -s /home/yourusername/Apps/opencamlib/src/lib/STLTools.py ~/Apps/blender-3.0.0-linux-x64/3.0/python/lib/python3.9/site-packages/
+$ ln -s /home/yourusername/Apps/opencamlib/src/lib/procmemory.py ~/Apps/blender-3.0.0-linux-x64/3.0/python/lib/python3.9/site-packages/
+$ ln -s /home/yourusername/Apps/opencamlib/src/lib/camvtk.py ~/Apps/blender-3.0.0-linux-x64/3.0/python/lib/python3.9/site-packages/
+$ ln -s /home/yourusername/Apps/opencamlib/src/lib/pyocl.py ~/Apps/blender-3.0.0-linux-x64/3.0/python/lib/python3.9/site-packages/
 ```
 ## next steps can be found in this link
 https://github.com/vilemduha/blendercam/wiki/Using-Blendercam-from-github
