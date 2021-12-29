@@ -66,7 +66,7 @@ now we need to link or copy some files to the blender python3.9 interpreter
 Depending on your base system python files may be in other place or other
 
 
-from system if yuo ran ```sudo make install``` files should be here
+from system if you ran ```sudo make install``` files should be here
 
 ```
 /usr/lib/python3/dist-packages/ocl.so
