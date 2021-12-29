@@ -9,7 +9,7 @@ $ cd ~/
 $ mkdir Apps
 $ cd Apps
 $ wget https://ftp.nluug.nl/pub/graphics/blender/release/Blender3.0/blender-3.0.0-linux-x64.tar.xz
-$ tar xf blender-3.0-linux-x64.tar.xz
+$ tar xf blender-3.0.0-linux-x64.tar.xz
 $ cd blender-3.0-linux-x64/3.0/python/bin
 $ ./python3.9 -m ensurepip
 $ ./python3.9 -m pip install shapely
