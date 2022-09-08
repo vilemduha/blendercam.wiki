@@ -1,16 +1,16 @@
 # Installation
 
 ## Obtaining Blender
-Download portable version for linux64 3.0
+Download portable version for linux64 3.3
 from a command line as user to download and extract blender
 
 ```
 $ cd ~/
 $ mkdir Apps
 $ cd Apps
-$ wget https://ftp.nluug.nl/pub/graphics/blender/release/Blender3.2/blender-3.2.2-linux-x64.tar.xz
-$ tar xf blender-3.2.2-linux-x64.tar.xz
-$ cd blender-3.2.2-linux-x64/3.2/python/bin
+$ wget https://ftp.nluug.nl/pub/graphics/blender/release/Blender3.3/blender-3.3.0-linux-x64.tar.xz
+$ tar xf blender-3.3.0-linux-x64.tar.xz
+$ cd blender-3.3.0-linux-x64/3.3/python/bin
 $ ./python3.10 -m ensurepip
 $ ./python3.10 -m pip install --upgrade pip
 $ ./python3.10 -m pip install shapely
@@ -91,21 +91,21 @@ opencamlib/src/lib/pyocl.py
 please change the following instructions to match your path
 
 ```
-$ ln -s /usr/lib/python3/dist-packages/ocl.so ~/Apps/blender-3.2.2-linux-x64/3.2/python/lib/python3.10/site-packages/
-$ ln -s /usr/lib/python3/dist-packages/STLTools.py ~/Apps/blender-3.2.2-linux-x64/3.2/python/lib/python3.10/site-packages/
-$ ln -s /usr/lib/python3/dist-packages/procmemory.py ~/Apps/blender-3.2.2-linux-x64/3.2/python/lib/python3.10/site-packages/
-$ ln -s /usr/lib/python3/dist-packages/camvtk.py ~/Apps/blender-3.2.2-linux-x64/3.2/python/lib/python3.10/site-packages/
-$ ln -s /usr/lib/python3/dist-packages/pyocl.py ~/Apps/blender-3.2.2-linux-x64/3.2/python/lib/python3.10/site-packages/
+$ ln -s /usr/lib/python3/dist-packages/ocl.so ~/Apps/blender-3.3.0-linux-x64/3.3/python/lib/python3.10/site-packages/
+$ ln -s /usr/lib/python3/dist-packages/STLTools.py ~/Apps/blender-3.3.0-linux-x64/3.3/python/lib/python3.10/site-packages/
+$ ln -s /usr/lib/python3/dist-packages/procmemory.py ~/Apps/blender-3.3.0-linux-x64/3.3/python/lib/python3.10/site-packages/
+$ ln -s /usr/lib/python3/dist-packages/camvtk.py ~/Apps/blender-3.3.0-linux-x64/3.3/python/lib/python3.10/site-packages/
+$ ln -s /usr/lib/python3/dist-packages/pyocl.py ~/Apps/blender-3.3.0-linux-x64/3.3/python/lib/python3.10/site-packages/
 ```
 or
 
 
 ```
-$ ln -s /home/yourusername/Apps/opencamlib/build/src/ocl.so ~/Apps/blender-3.2.2-linux-x64/3.2/python/lib/python3.10/site-packages/
-$ ln -s /home/yourusername/Apps/opencamlib/src/lib/STLTools.py ~/Apps/blender-3.2.2-linux-x64/3.2/python/lib/python3.10/site-packages/
-$ ln -s /home/yourusername/Apps/opencamlib/src/lib/procmemory.py ~/Apps/blender-3.2.2-linux-x64/3.2/python/lib/python3.10/site-packages/
-$ ln -s /home/yourusername/Apps/opencamlib/src/lib/camvtk.py ~/Apps/blender-3.2.2-linux-x64/3.2/python/lib/python3.10/site-packages/
-$ ln -s /home/yourusername/Apps/opencamlib/src/lib/pyocl.py ~/Apps/blender-3.2.2-linux-x64/3.2/python/lib/python3.10/site-packages/
+$ ln -s /home/yourusername/Apps/opencamlib/build/src/ocl.so ~/Apps/blender-3.3.0-linux-x64/3.3/python/lib/python3.10/site-packages/
+$ ln -s /home/yourusername/Apps/opencamlib/src/lib/STLTools.py ~/Apps/blender-3.3.0-linux-x64/3.3/python/lib/python3.10/site-packages/
+$ ln -s /home/yourusername/Apps/opencamlib/src/lib/procmemory.py ~/Apps/blender-3.3.0-linux-x64/3.3/python/lib/python3.10/site-packages/
+$ ln -s /home/yourusername/Apps/opencamlib/src/lib/camvtk.py ~/Apps/blender-3.3.0-linux-x64/3.3/python/lib/python3.10/site-packages/
+$ ln -s /home/yourusername/Apps/opencamlib/src/lib/pyocl.py ~/Apps/blender-3.3.0-linux-x64/3.3/python/lib/python3.10/site-packages/
 ```
 ## next steps can be found in this link
 https://github.com/vilemduha/blendercam/wiki/Using-Blendercam-from-github
