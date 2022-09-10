@@ -13,7 +13,7 @@ Open Finder, navigate to Applications, right click on blender and select ‘Show
 ```
 cd /Applications/Blender.app/Contents/Resources/3.2/python/bin
 ```
-## 5. Execute the following one after another:
+## 5. Install shapely and equation:
 ```
 ./python3.10 -m ensurepip
 ./python3.10 -m pip install shapely
