@@ -20,4 +20,7 @@ cd /Applications/Blender.app/Contents/Resources/3.2/python/bin
 ./python3.10 -m pip install Equation
 ```
 Now Blender is ready for BlenderCam addon installation.
+## Next steps can be found in this link
+https://github.com/vilemduha/blendercam/wiki/Using-Blendercam-from-github
+
 Enjoy
