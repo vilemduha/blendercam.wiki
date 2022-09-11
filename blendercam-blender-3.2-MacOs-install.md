@@ -1,6 +1,7 @@
 # Installation
 ## 1. Download & install MacPorts
 Download & install MacPorts for your version of the Mac operating system:
+
 https://www.macports.org/install.php
 ## 2. Install Geos 
 Open Terminal and run the following code to install Geos:
