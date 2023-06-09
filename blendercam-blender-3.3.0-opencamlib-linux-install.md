@@ -128,3 +128,17 @@ COMMAND ${PYTHON_EXECUTABLE} -c "from distutils.sysconfig import get_python_lib;
 ..
 COMMAND ${PYTHON_EXECUTABLE} -c "from distutils.sysconfig import get_python_lib; print( get_python_lib(plat_specific=1,standard_lib=0,prefix=\"/usr/local\"))"
 ```
+### Manjaro
+Install from AUR opencamlib-git and blendercam-git:
+```
+sudo pamac install opencamlib-git blendercam-git
+```
+Make opencamlib visible for Blender. Link the main files from opencamlib in the python site-packages folder. Please adapt the target path (python folder). In this example python3.11 is used by Blender. If you upgrade to a new python release, you need to run this command accordingly:
+```
+sudo ln -s /usr/opencamlib/ocl.so /usr/opencamlib/procmemory.py /usr/opencamlib/pyocl.py /usr/opencamlib/STLTools.py /usr/opencamlib/camvtk.py /usr/lib/python3.11/site-packages/
+```
+
+With a new Blender version you may be need to build again blendercam-git:
+```
+sudo pamac install blendercam-git
+```
